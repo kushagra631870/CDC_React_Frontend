@@ -11726,3 +11726,43 @@ color: #fff;
 .footer-top.wpding {
     background: #010c26;
 }
+.menu-tab {
+  position: relative;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+.menu-tab:hover {
+  color: #2563eb;
+}
+
+.submenu {
+  position: absolute;
+  list-style: none;
+  padding: 10px;
+  margin-top: 8px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+/* Default menu background */
+.menu-area {
+  background: transparent !important;
+  transition: background 0.10s ease;
+}
+
+/* Sticky state after scroll */
+.menu-area.sticky-menu {
+  background: #fff !important;
+  transition: background 0.10s ease;
+}
+
+/* Fix submenu when sticky */
+.menu-area.sticky-menu ul li ul {
+  background: #fff !important;
+}
+.menu-area.sticky-menu ul li ul li a {
+  color: #333 !important;
+}
+
+

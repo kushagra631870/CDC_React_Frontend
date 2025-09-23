@@ -29,13 +29,24 @@ function Touch() {
                   <img src="assets/img/bg/contact-icon01.png" alt="image" />
                 </div>
                 <div className="services-content2">
-                 
+
+
+                 <h5>
+                    <h5>
+                  <span>Training & Placement Officers</span>
+                 </h5>
+                    <a href="tel:+918826824591">+91 96338 92340</a>
+                  </h5>
+                  <h5>
+                    <a href="tel:+918826824591">+91 90101 62099</a>
+                  </h5>
                   <h5>
                   <span>Placement Executive</span>
                  </h5>
                   <h5>
                     <a href="tel:+918826824591">+91 85533 16439</a>
                   </h5>
+                  
 
                   <p>Phone Support</p>
                 </div>

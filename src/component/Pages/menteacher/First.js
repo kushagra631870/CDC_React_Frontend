@@ -34,31 +34,39 @@ function First() {
       role: "Assistant Professor",
       dept: "Dept. of Civil & Infrastructure Engineering",
       image: facultyInChargeImage2,
-      phone: "",
+      phone: "+91 99751 09110",
       mail: "aniket.kataware@iitdh.ac.in",
     },
   ];
 
   const TPO = [
     {
-      name: "Murali Krishna E",
-      role: "Training & Placement Officer",
-      dept: "",
-      image: TPO_Image,
-      mail: "muralik@iitdh.ac.in",
-      Email: "muralik@iitdh.ac.in",
-      position: "Training & Placement Officer",
-    },
-    {
       name: "Nethaji Kumar D",
       role: "Training & Placement Officer",
       dept: "",
       image: tpo1,
+      phone: "+91 96388 92340",
       mail: "nethajikumar@iitdh.ac.in",
       Email: "nethajikumar@iitdh.ac.in",
       position: "Training & Placement Officer",
+      linkedin:
+      "https://www.linkedin.com/in/nethaji-kumar-d-19977277/?originalSubdomain=in",
+      
     },
+    {
+      name: "Murali Krishna E",
+      role: "Training & Placement Officer",
+      dept: "",
+      image: TPO_Image,
+      phone: "+91 90101 62099",
+      mail: "muralik@iitdh.ac.in",
+      Email: "muralik@iitdh.ac.in",
+      position: "Training & Placement Officer",
+       linkedin: "https://in.linkedin.com/in/emkemk",
+  },
+
   ];
+
   const placementExecutive = [
     {
       name: "Sameer Joshi",
@@ -101,7 +109,7 @@ function First() {
       mail: "dhriti.ghost@iitdh.ac.in",
     },
     {
-      name: "Dr. Shashwata Ghosh",
+      name: "Dr. Shashwata Ghosh",
       role: "Assistant Professor",
       dept: "Dept. of Chemical Engineering",
       image: facultyAdvisorsImage5,
@@ -123,8 +131,8 @@ function First() {
       image: teamMemberImage2,
       phone: "+91 93474 58634",
       mail: "220120028@iitdh.ac.in",
-      linkedin: "https://www.linkedin.com/in/velivela-mohith-naga-sai-4a3b32264/?originalSubdomain=in",
-      
+      linkedin:
+        "https://www.linkedin.com/in/velivela-mohith-naga-sai-4a3b32264/?originalSubdomain=in",
     },
     {
       name: "Surya Narayan Upadhyay",
@@ -132,7 +140,7 @@ function First() {
       image: teamMemberImage1,
       phone: "+91 73984 21950",
       mail: "220020052@iitdh.ac.in",
-      linkedin: "https://www.linkedin.com/in/surya-narayan-upadhyay/"
+      linkedin: "https://www.linkedin.com/in/surya-narayan-upadhyay/",
     },
   ];
 
@@ -151,65 +159,6 @@ function First() {
     { name: "Swaroop Sahoo", mail: "", phone: "" },
   ];
 
-  const cdcTeam = [
-    [
-      "Nilesh",
-      "Yash",
-      "Varshita",
-      "Abhiraj",
-      "Shreya",
-      "Ritesh",
-      "Kavichelvan",
-      "Shreyas",
-      "Dev Srivastav",
-      "Saikat Ghosh",
-      "Vidit",
-      "Swaroop Sahoo",
-    ],
-
-    // [
-    //   "Lavanya Shende",
-    //   "Md Inzamamul Haque",
-    //   "Meghana Bhat",
-    //   "Nandini G",
-    //   "Nihar Sagar G",
-    //   "Nipun Gupta",
-    //   "Nishant Shailesh Mehta",
-    //   "Omkar Kulkarni",
-    //   "Prajwal N Prasad",
-    //   "Prashant Veer",
-    //   "Priyanshu Mishra",
-    //   "Rishita Seepana",
-    //   "Sai Sreeharsha Bolloju",
-    // ],
-    // [
-    //   "Shubham Raj",
-    //   "Shubhranil Kundu",
-    //   "Siddharth Kumar Nishad",
-    //   "Sujay C",
-    //   "Surya Narayan Upadhyay",
-    //   "Utkarsh Gupta",
-    //   "Vatista Kachroo",
-    //   "Vedansh Chaudhary",
-    //   "Vedant Kannur",
-    //   "Velivela Mohith Naga Sai",
-    //   "Vidhi Kadam",
-    //   "Vidit Parikh",
-    //   "Yash Halbhavi",
-    // ],
-  ];
-
-  const cdcTechTeam = [
-    [
-      "Jaya Surya",
-      "Nitin Vangipuram",
-      "R Eshwar",
-      "Akella Vyaghra Satya Sreenivasu",
-      "Parikshit Gehlaut",
-      "Sivamohan",
-    ],
-  ];
-
   return (
     <>
       <section
@@ -218,15 +167,13 @@ function First() {
       >
         <div className="container">
           <div className="col">
+            {/* Faculty in Charge */}
             <div className="col">
               <div
                 className="d-flex justify-content-center"
-                style={{
-                  paddingBottom: "30px",
-                  paddingTop: "10px",
-                }}
+                style={{ paddingBottom: "30px", paddingTop: "10px" }}
               >
-                <h2>Faculty In Charge</h2>
+                <h2>Chairman & Vice Chairman</h2>
               </div>
               <div className="row d-flex justify-content-center">
                 {facultyInCharge.map((member, index) => (
@@ -234,15 +181,14 @@ function First() {
                     <div className="single-team mb-40">
                       <div className="team-thumb">
                         <div className="brd">
-                          <Link to="#">
-                            {" "}
+                          <Link to="/menteacher">
                             <img src={member.image} alt="img" />
                           </Link>
                         </div>
                       </div>
                       <div className="team-info">
                         <h4>
-                          <Link to="#">{member.name}</Link>
+                          <Link to="/menteacher">{member.name}</Link>
                         </h4>
                         <p>{member.role}</p>
                         <p>{member.dept}</p>
@@ -258,6 +204,7 @@ function First() {
                                 <i className="fa fa-phone" />
                               </Link>
                             </li>
+                            
                           </ul>
                         </div>
                       </div>
@@ -267,30 +214,24 @@ function First() {
               </div>
             </div>
 
-            {/* <div className="d-flex justify-content-center row"> */}
-             <h2 className="text-center">Training & Placement Officer</h2>
+            {/* TPO */}
+            <h2 className="text-center">Training & Placement Officer</h2>
             {TPO.length > 0 && (
               <div className="col">
-                <div
-                  className="d-flex justify-content-center"
-                  style={{ paddingBottom: "30px", paddingTop: "10px" }}
-                ></div>
                 <div className="row d-flex justify-content-center">
                   {TPO.map((member, index) => (
                     <div key={index} className="col-xl-3 col-md-6">
-                     
                       <div className="single-team mb-40">
                         <div className="team-thumb">
                           <div className="brd">
-                            <Link to="#">
-                              {" "}
+                            <Link to="/menteacher">
                               <img src={member.image} alt="img" />
                             </Link>
                           </div>
                         </div>
                         <div className="team-info">
                           <h4>
-                            <Link to="#">{member.name}</Link>
+                            <Link to="/menteacher">{member.name}</Link>
                           </h4>
                           <p>{member.role}</p>
                           <p>{member.phone}</p>
@@ -298,16 +239,27 @@ function First() {
                           <div className="team-social">
                             <ul>
                               <li>
-                                {" "}
                                 <Link to={`mailto:${member.mail}`}>
                                   <i className="fa fa-envelope" />
                                 </Link>
                               </li>
-                              {/* <li>
+                              <li>
                                 <Link to={`tel:${member.phone}`}>
                                   <i className="fa fa-phone" />
                                 </Link>
-                              </li> */}
+                              </li>
+                            
+                              {member.linkedin && (
+      <li>
+        <a
+          href={member.linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i className="fab fa-linkedin" />
+        </a>
+      </li>
+    )}
                             </ul>
                           </div>
                         </div>
@@ -318,46 +270,29 @@ function First() {
               </div>
             )}
 
-            {/* <div className="d-flex justify-content-center row"> */}
+            {/* Placement Executive */}
             {placementExecutive.length > 0 && (
               <div className="col">
-                <div
-                  className="d-flex justify-content-center"
-                  style={{ paddingBottom: "30px", paddingTop: "10px" }}
-                ></div>
                 <div className="row d-flex justify-content-center">
-                <h2 className="text-center">Placement Executive</h2>
+                  <h2 className="text-center">Placement Executive</h2>
                   {placementExecutive.map((member, index) => (
                     <div key={index} className="col-xl-3 col-md-6">
-                      {/* <h2 className="text-center">{member.position}</h2> */}
                       <div className="single-team mb-40">
                         <div className="team-thumb">
                           <div className="brd">
-                            <Link to="#">
-                              {" "}
+                            <Link to="/menteacher">
                               <img src={member.image} alt="img" />
                             </Link>
                           </div>
                         </div>
                         <div className="team-info">
                           <h4>
-                            <Link to="#">{member.name}</Link>
+                            <Link to="/menteacher">{member.name}</Link>
                           </h4>
                           <p>{member.role}</p>
                           <div className="team-social">
                             <ul>
-                              {/* <li>
-                                <Link to={member.linkedin}>
-                                  <i className="fab fa-linkedin" />
-                                </Link>
-                              </li>
                               <li>
-                                <Link to={member.instagram}>
-                                  <i className="fab fa-instagram" />
-                                </Link>
-                              </li>*/}
-                              <li>
-                                {" "}
                                 <Link to={`mailto:${member.mail}`}>
                                   <i className="fa fa-envelope" />
                                 </Link>
@@ -377,67 +312,7 @@ function First() {
               </div>
             )}
 
-            {/* </div> */}
-            {/* CDC Student Heads */}
-            <div className="col">
-              <div
-                className="d-flex justify-content-center"
-                style={{ paddingBottom: "30px", paddingTop: "10px" }}
-              >
-                <h2>CDC Student Heads</h2>
-              </div>
-              <div className="row">
-                {teamMembers.map((member, index) => (
-                  <div key={index} className="col-xl-6 col-md-6">
-                    <div
-                      className="single-team mb-40"
-                      style={{ minHeight: "350px" }}
-                    >
-                      <div className="team-thumb">
-                        <div className="brd">
-                          <Link to="#">
-                            {" "}
-                            <img src={member.image} alt="img" />
-                          </Link>
-                        </div>
-                      </div>
-                      <div className="team-info">
-                        <h4>
-                          <Link to="#">{member.name}</Link>
-                        </h4>
-                        <p>{member.role}</p>
-                        <div className="team-social">
-                          <ul>
-                            <li>
-                              <Link to={member.linkedin}>
-                                <i className="fab fa-linkedin" />
-                              </Link>
-                            </li>
-                            {/* <li>
-                              <Link to={member.instagram}>
-                                <i className="fab fa-instagram" />
-                              </Link>
-                            </li> */}
-                            <li>
-                              <Link to={`tel:${member.phone}`}>
-                                <i className="fa fa-phone" />
-                              </Link>
-                            </li>
-                            <li>
-                              {" "}
-                              <Link to={`mailto:${member.mail}`}>
-                                <i className="fa fa-envelope" />
-                              </Link>
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
+            {/* Faculty Advisors */}
             <div className="col">
               <div
                 className="d-flex justify-content-center"
@@ -454,15 +329,14 @@ function First() {
                     >
                       <div className="team-thumb">
                         <div className="brd">
-                          <Link to="#">
-                            {" "}
+                          <Link to="/menteacher">
                             <img src={member.image} alt="img" />
                           </Link>
                         </div>
                       </div>
                       <div className="team-info">
                         <h4>
-                          <Link to="#">{member.name}</Link>
+                          <Link to="/menteacher">{member.name}</Link>
                         </h4>
                         <p>{member.role}</p>
                         <p>{member.dept}</p>
@@ -481,55 +355,80 @@ function First() {
                 ))}
               </div>
             </div>
-            {/* Senior Coordinators */}
-            <div
-              className="col-12"
-              style={{
-                display: "flex",
-                alignContent: "center",
-                justifyContent: " center",
-              }}
-            >
-              <div className="card col-md-6">
-                <div className="card-body" >
-                  <h3 className="text-center">Student Coordinators</h3>
-                  <div className="row">
+
+            {/* Student Heads */}
+            <div className="col">
+              <div
+                className="d-flex justify-content-center"
+                style={{ paddingBottom: "30px", paddingTop: "10px" }}
+              >
+                <h2>CDC Student Heads</h2>
+              </div>
+              <div className="row">
+                {teamMembers.map((member, index) => (
+                  <div key={index} className="col-xl-6 col-md-6">
+                    <div
+                      className="single-team mb-40"
+                      style={{ minHeight: "350px" }}
+                    >
+                      <div className="team-thumb">
+                        <div className="brd">
+                          <Link to="/menteacher">
+                            <img src={member.image} alt="img" />
+                          </Link>
+                        </div>
+                      </div>
+                      <div className="team-info">
+                        <h4>
+                          <Link to="/menteacher">{member.name}</Link>
+                        </h4>
+                        <p>{member.role}</p>
+                        <div className="team-social">
+                          <ul>
+                            <li>
+                              <Link to={member.linkedin}>
+                                <i className="fab fa-linkedin" />
+                              </Link>
+                            </li>
+                            <li>
+                              <Link to={`tel:${member.phone}`}>
+                                <i className="fa fa-phone" />
+                              </Link>
+                            </li>
+                            <li>
+                              <Link to={`mailto:${member.mail}`}>
+                                <i className="fa fa-envelope" />
+                              </Link>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Student Coordinators (Compact Grid) */}
+            <div className="col-12 mt-5">
+              <div className="card col-md-10 mx-auto">
+                <div className="card-body">
+                  <h3 className="text-center mb-4">Student Coordinators</h3>
+                  <div className="row text-center">
                     {seniorCoordinators.map((member, index) => (
-                      <div key={index} className="mb-4">
-                        <div className="single-team" style={{ height: "12vh" }}>
-                          <div
-                            className="team-info"
-                            style={{
-                              display: "flex",
-                              alignContent: "center",
-                              justifyContent: " center",
-                            }}
-                          >
-                            <h4
-                              style={{
-                                flex: 1,
-                                display: "flex",
-                                justifyContent: "center",
-                                alignItems: "center",
-                              }}
-                            >
-                              <Link to="#">{member.name}</Link>
-                            </h4>
-                            <div className="team-social" style={{ flex: 1 }}>
-                              <ul>
-                                <li>
-                                  <Link to={`mailto:${member.mail}`}>
-                                    <i className="fa fa-envelope" />
-                                  </Link>
-                                </li>
-                                <li>
-                                  <Link to={`tel:${member.phone}`}>
-                                    <i className="fa fa-phone" />
-                                  </Link>
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
+                      <div key={index} className="col-md-4 col-sm-6 mb-3">
+                        <h5>{member.name}</h5>
+                        <div>
+                          {member.mail && (
+                            <Link to={`mailto:${member.mail}`} className="mx-2">
+                              <i className="fa fa-envelope" />
+                            </Link>
+                          )}
+                          {member.phone && (
+                            <Link to={`tel:${member.phone}`} className="mx-2">
+                              <i className="fa fa-phone" />
+                            </Link>
+                          )}
                         </div>
                       </div>
                     ))}
@@ -538,63 +437,6 @@ function First() {
               </div>
             </div>
           </div>
-          {/* team members  */}
-          {/* <div className="container mt-4">
-            <div className="row">
-              <div
-                className="d-flex justify-content-center"
-                style={{ paddingBottom: "30px", paddingTop: "10px" }}
-              >
-                <h2>CDC Student Members</h2>
-              </div>
-              <div className="col-12 col-md-9 ">
-                <div className="card">
-                  <div className="card-body">
-                    <h3 className="text-center">CDC Team</h3>
-                    <div className="row">
-                      {cdcTeam.map((team, index) => (
-                        <div key={index} className="col-md-4 col-sm-12 ">
-                          <ul className="list-group">
-                            {team.map((member, memberIndex) => (
-                              <li
-                                key={memberIndex}
-                                className="list-group-item border-0"
-                              >
-                                {member}
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div className="col-12 col-md-3 ">
-                <div className="card">
-                  <div className="card-body">
-                    <h3 className="text-center">Technical Team</h3>
-                    <div className="row">
-                      {cdcTechTeam.map((team, index) => (
-                        <div key={index} className="col-md-12 col-sm-12 ">
-                          <ul className="list-group">
-                            {team.map((member, memberIndex) => (
-                              <li
-                                key={memberIndex}
-                                className="list-group-item border-0"
-                              >
-                                {member}
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div> */}
         </div>
       </section>
     </>

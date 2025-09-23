@@ -1,0 +1,77 @@
+/* StudentsMain.css */
+
+/* Menu tabs */
+.menu-tab {
+  position: relative;
+  font-weight: 600;
+  cursor: pointer;
+  color: #1e293b;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.menu-tab:hover {
+  background: #f3f4f6;
+}
+
+/* Dropdown submenu */
+.submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  list-style: none;
+  padding: 8px 0;
+  margin: 4px 0 0;
+  display: none;
+  min-width: 180px;
+  z-index: 100;
+}
+
+.menu-tab:hover .submenu {
+  display: block;
+}
+
+/* Submenu items */
+.submenu li {
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #374151;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.submenu li:hover {
+  background: #f1f5f9;
+  color: #2563eb;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .menu-tab {
+    width: 100%;
+    text-align: left;
+  }
+
+  .submenu {
+    position: static;
+    border: none;
+    box-shadow: none;
+    margin: 0;
+    padding: 0;
+    display: none;
+  }
+
+  .menu-tab:hover .submenu {
+    display: block;
+  }
+
+  .submenu li {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+  }
+}

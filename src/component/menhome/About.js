@@ -21,12 +21,12 @@ function About() {
                 <div
                   className="about-text second-about"
                   style={{
-                    top: "30px",
+                    top: "20px",
                     width: "250px",
                     height: "100px",
                     bottom: "-10px",
                     padding: "20px",
-                    left: "357px",
+                    left: "300px",
                   }}
                 >
                   <span>
@@ -53,24 +53,14 @@ function About() {
                         university where a renowned design school comes together with
                         premier colleges, we are making learning more relevant and
                         transformational. */}
-                  Established in 2016 as an autonomous institute of national
-                  importance by the Ministry of Human Resource Development
-                  (MHRD), Indian Institute of Technology Dharwad (IIT Dharwad)
-                  aims at producing world class engineers who are capable of
-                  establishing themselves in the higher echelons of any field
-                  they venture into.
+                 
                 </p>
                 <p style={{textAlign:"justify"}}>
                   {/* We are proud to offer top ranige in employment services such and
                         asser payroll and benefits administrato managemen and asistance with
                         global business range ployment employer readings from religious
                         texts or literature are also commonly inc compliance. */}
-                  The institute offers three UG programs – B.Tech. in Computer
-                  Science and Engineering, Electrical Engineering and Mechanical
-                  Engineering. Ph.D Programs are offered in the areas of
-                  Electrical Engineering, Mechanical Engineering, Mathematics,
-                  Computer Science, Physics, Humanities and Social Sciences,
-                  Biosciences Bioengineering and Chemistry.
+                  Indian Institute of Technology dhArwAD (IITdh) is one of the third Generation (3-G) IITs, which were established by the Ministry of Education (MoE), Government of India (GoI). It was started in August 2016 under the mentorship of IIT Bombay. Our academic journey began in the Academic Year (AY) 2016-17, with the establishment of four-year Bachelor of Technology (B. Tech.) programs - Mechanical Engineering (ME), Electrical Engineering (EE) and Computer Science & Engineering (CSE).
                 </p>
                 {/* <p>
                     The institute aims to make education an innovative and enriching experience through a unique blend of academic, sports and extra-curricular programs delivered within a student-centric culture to enable the younger generation emerge as future leaders.

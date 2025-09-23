@@ -1,458 +1,322 @@
-import React, { useState, useEffect } from "react";
+// src/component/headerone/Main.js
+import React, { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import logo from "../../assets/img/Cdc_Logos/cdc_logo.png";
+
 function Main() {
-  const [Btnshow, setBtnshow] = useState(false);
-  const [mobile, setmobile] = useState(false);
-  const [Events, setEvent] = useState(false);
-  const [News, setNews] = useState(false);
-  const [Services, setServices] = useState(false);
-  const [Blog, setblog] = useState(false);
-
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [hideHeader, setHideHeader] = useState(false);
+  const [isMobile, setIsMobile] = useState(false);
+  const lastScrollY = useRef(0);
 
+  // Detect mobile breakpoint
   useEffect(() => {
-    const handleScroll = () => {
-      const scrollTop =
-        window.pageYOffset || document.documentElement.scrollTop;
-      setIsScrolled(scrollTop > 0);
-    };
-
-    window.addEventListener("scroll", handleScroll);
+    const mq = window.matchMedia("(max-width: 991px)");
+    const update = () => setIsMobile(mq.matches);
+    update();
+    mq.addEventListener ? mq.addEventListener("change", update) : mq.addListener(update);
     return () => {
-      window.removeEventListener("scroll", handleScroll);
+      mq.removeEventListener ? mq.removeEventListener("change", update) : mq.removeListener(update);
     };
   }, []);
 
+  // Scroll + auto-hide logic
+  useEffect(() => {
+    const onScroll = () => {
+      const y = Math.max(0, window.scrollY || document.documentElement.scrollTop || 0);
+
+      setIsScrolled(y > 10);
+
+      if (!isMobile) {
+        setHideHeader(false);
+        lastScrollY.current = y;
+        return;
+      }
+
+      // If mobile menu open, keep header visible
+      if (isMenuOpen) {
+        setHideHeader(false);
+        lastScrollY.current = y;
+        return;
+      }
+
+      const goingDown = y > lastScrollY.current;
+      const passedThreshold = y > 80;
+
+      // Hide only when scrolling down and past threshold
+      if (goingDown && passedThreshold) {
+        setHideHeader(true);
+      } else {
+        setHideHeader(false);
+      }
+
+      lastScrollY.current = y;
+    };
+
+    // Run once to set initial
+    onScroll();
+
+    let rafId = 0;
+    const onScrollRaf = () => {
+      cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(onScroll);
+    };
+
+    window.addEventListener("scroll", onScrollRaf, { passive: true });
+    return () => {
+      cancelAnimationFrame(rafId);
+      window.removeEventListener("scroll", onScrollRaf);
+    };
+  }, [isMobile, isMenuOpen]);
+
+  const toggleMobileMenu = () => {
+    setIsMenuOpen((open) => {
+      const next = !open;
+      if (next) setHideHeader(false); // reveal header if opening menu
+      return next;
+    });
+  };
+
   return (
-    <>
-      <header className="header-area header-three">
-        <div
-          id="header-sticky"
-          className={`menu-area${isScrolled ? "menu-area sticky-menu" : ""}`}
-        >
-          <div className="container">
-            <div className="second-menu">
-              <div className="row align-items-center p-2">
-                <div className="col-xl-3 col-lg-3">
-                  <div className="logo" style={{ width: "200px" }}>
-                    {" "}
-                    {/* Added a logo and adjusted its width */}
-                    <Link to="/">
-                      <img src={logo} alt="logo" />
-                    </Link>
-                  </div>
-                </div>
-                <div
-                  className="col-xl-7 col-lg-7"
-                  style={{ marginLeft: "100px" }}
-                >
-                  <div className="main-menu text-right text-xl-right">
-                    <nav id="mobile-menu">
-                      <ul>
-                        <li className="has-sub">
-                          <Link to="/about">About Us</Link>
-                        </li>
-                        <li className="has-sub">
-                          <Link>For Students</Link>
-                          <ul>
-                            <li>
-                              <Link
-                                to="https://drive.google.com/file/d/1TMw1GLrgmZ2Ay9GUJFRHEtTOA4L3Znb_/view?usp=sharing"
-                                target="_blank"
-                              >
-                                Placements - Rules & Regulations
-                              </Link>
-                            </li>
-                            <li>
-                              {" "}
-                              <Link
-                              >
-                                Internships - Rules & Regulations
-                              </Link>
-                            </li>
-                            <li>
-                              {" "}
-                              <Link
-                                to="https://drive.google.com/file/d/1a8cRL4i3aeEWcCVRQIRAv-DrFybPl9N0/view"
-                                target="_blank"
-                              >
-                                Internship Information
-                              </Link>
-                            </li>
-                            <li>
-                              <Link
-                                to="https://cdc.iitdh.ac.in/portal/index.html"
-                                target="_blank"
-                              >
-                                Student Portal
-                              </Link>
-                            </li>
-                            <li>
-                              {/* <Link to="/student/faq">
-                                FAQs
-                              </Link> */}
-                            </li>
-                            {/* <li>
-                              {" "}
-                              <Link to="/single-courses-2">
-                                Course Details 02
-                              </Link>
-                            </li> */}
-                          </ul>
-                        </li>
-                        <li className="has-sub">
-                          <Link>For Recruiters</Link>
-                          <ul>
-                            <li>
-                              <Link to="/placement">Placement</Link>
-                            </li>
-                            <li>
-                              <Link to="/internship">Internship</Link>
-                            </li>
-                            <li>
-                              <Link
-                                to="https://drive.google.com/file/d/12pAxMUUjzrhTeVq0xXWOv84mGW_dbEvO/view"
-                                target="_blank"
-                              >
-                                Brochure
-                              </Link>
-                            </li>
-                            <li>
-                              <Link to="/recruiter/faq">FAQs</Link>
-                            </li>
-                            {/* <li>
-                              <Link to="/pricing">Pricing</Link>
-                            </li>
-                            <li>
-                              <Link to="/faq">Faqs</Link>
-                            </li>
-                            <li>
-                              <Link to="/team">Teacher</Link>
-                            </li>
-                            <li>
-                              <Link to="/team-single">Teacher Details</Link>
-                            </li>
-                            <li>
-                              <Link to="/404-error">404 Error</Link>
-                            </li> */}
-                          </ul>
-                        </li>
-                        <li className="has-sub">
-                          <Link to="/blog">Blog</Link>
-                          {/* <ul>
-                            <li>
-                              <Link to="/blog">Blog</Link>
-                            </li>
-                            <li>
-                              <Link to="/blog-details">Blog Details</Link>
-                            </li>
-                          </ul> */}
-                        </li>
-                        <li className="has-sub">
-                          <Link to="/event">Events</Link>
-                        </li>
-                        <li className="has-sub">
-                          <Link to="/contact">Contact Us</Link>
-                        </li>
-                      </ul>
-                    </nav>
-                  </div>
-                </div>
-                <div className="col-12">
-                  <div className="mobile-menu mean-container">
-                    <div className="mean-bar">
-                      <a
-                        href="#"
-                        onClick={() => setmobile(!mobile)}
-                        className={`meanmenu-reveal ${mobile && "meanclose"}`}
-                        style={{
-                          right: 0,
-                          left: "auto",
-                          top: isScrolled ? "auto" : "-10px",
-                          textAlign: "center",
-                          textIndent: 0,
-                          fontSize: 18,
-                        }}
-                      >
-                        {mobile ? (
-                          "X"
-                        ) : (
-                          <span>
-                            <span>
-                              <span></span>
-                            </span>
-                          </span>
-                        )}
-                      </a>
-                      {mobile && (
-                        <nav className="mean-nav">
-                          <ul style={{ display: "block" }}>
-                            {/* <li className="has-sub">
-                              <Link to="/">Home</Link> */}
-                            {/* {Events && (
-                                <ul style={{ display: "block" }}>
-                                  <li>
-                                    <Link to="/">University</Link>
-                                  </li>
-                                  <li>
-                                    <Link to="/home-two">Kindergarten</Link>
-                                  </li>
-                                  <li>
-                                    <Link to="/home-three">High School</Link>
-                                  </li>
-                                </ul>
-                              )} */}
-                            {/* <a
-                                className={`mean-expand ${
-                                  mobile && "mean-clicked"
-                                }`}
-                                onClick={() => {
-                                  setEvent(!Events);
-                                }}
-                                href="#"
-                                style={{ fontSize: 18 }}
-                              >
-                                {Events ? "-" : "+"}
-                              </a> */}
-                            {/* </li> */}
-                            <li onClick={() => setmobile(!mobile)}>
-                              <Link to="/about">About Us</Link>
-                            </li>
-                            <li className="has-sub">
-                              <Link>For Students</Link>
-                              {News && (
-                                <ul style={{ display: "block" }}>
-                                  <li onClick={() => setmobile(!mobile)}>
-                                    <Link
-                                      to="https://drive.google.com/file/d/1TMw1GLrgmZ2Ay9GUJFRHEtTOA4L3Znb_/view?usp=sharing"
-                                target="_blank"
-                                    >
-                                      Placements - Rules & Regulations
-                                    </Link>
-                                  </li>
-                                  <li onClick={() => setmobile(!mobile)}>
-                                    {" "}
-                                    <Link
-                                     
-                                    >
-                                      Internships - Rules & Regulations
-                                    </Link>
-                                  </li>
-                                  <li onClick={() => setmobile(!mobile)}>
-                                    {" "}
-                                    <Link
-                                      to="https://drive.google.com/file/d/1a8cRL4i3aeEWcCVRQIRAv-DrFybPl9N0/view"
-                                      target="_blank"
-                                    >
-                                      Internship Information
-                                    </Link>
-                                  </li>
-                                  <li onClick={() => setmobile(!mobile)}>
-                                    <Link
-                                      to="https://cdc.iitdh.ac.in/portal/index.html"
-                                      target="_blank"
-                                    >
-                                      Student Portal
-                                    </Link>
-                                  </li>
-                                  {/* <li>
-                                    <Link to="/student/faq" >
-                                      FAQs
-                                    </Link>
-                                  </li> */}
-                                  {/* <li>
-                                    {" "}
-                                    <Link to="/single-courses-2">
-                                      Course Details 02
-                                    </Link>
-                                  </li> */}
-                                </ul>
-                              )}
-
-                              <a
-                                className={`mean-expand ${
-                                  mobile && "mean-clicked"
-                                }`}
-                                onClick={() => {
-                                  setNews(!News);
-                                }}
-                                href="#"
-                                style={{ fontSize: 18 }}
-                              >
-                                {News ? "-" : "+"}
-                              </a>
-                            </li>
-                            <li className="has-sub">
-                              <Link>For Recruiters</Link>
-                              {Services && (
-                                <ul style={{ display: "block" }}>
-                                  <li onClick={() => setmobile(!mobile)}>
-                                    <Link to="/placement">Placement</Link>
-                                  </li>
-                                  <li onClick={() => setmobile(!mobile)}>
-                                    <Link to="/internship">Internship</Link>
-                                  </li>
-                                  <li onClick={() => setmobile(!mobile)}>
-                                    <Link
-                                      to="https://drive.google.com/file/d/12pAxMUUjzrhTeVq0xXWOv84mGW_dbEvO/view"
-                                      target="_blank"
-                                    >
-                                      Brochure
-                                    </Link>
-                                  </li>
-                                  <li onClick={() => setmobile(!mobile)}>
-                                    <Link to="/recruiter/faq">FAQs</Link>
-                                  </li>
-                                  {/* <li>
-                                    <Link to="/pricing">Pricing</Link>
-                                  </li>
-                                  <li>
-                                    <Link to="/faq">Faqs</Link>
-                                  </li>
-                                  <li>
-                                    <Link to="/team">Teacher</Link>
-                                  </li>
-                                  <li>
-                                    <Link to="/team-single">
-                                      Teacher Details
-                                    </Link>
-                                  </li>
-                                  <li>
-                                    <Link to="/404-error">404 Error</Link>
-                                  </li> */}
-                                </ul>
-                              )}
-                              <a
-                                className={`mean-expand ${
-                                  mobile && "mean-clicked"
-                                }`}
-                                onClick={() => {
-                                  setServices(!Services);
-                                }}
-                                href="#"
-                                style={{ fontSize: 18 }}
-                              >
-                                {Services ? "-" : "+"}
-                              </a>
-                            </li>
-                            <li
-                              className="has-sub"
-                              onClick={() => setmobile(!mobile)}
-                            >
-                              <Link to="/blog">Blog</Link>
-                              {/* {Blog && (
-                                <ul style={{ display: "block" }}>
-                                  <li>
-                                    <Link to="/blog">Blog</Link>
-                                  </li>
-                                  <li>
-                                    <Link to="/blog-details">Blog Details</Link>
-                                  </li>
-                                </ul>
-                              )}
-                              <a
-                                className={`mean-expand ${
-                                  mobile && "mean-clicked"
-                                }`}
-                                onClick={() => {
-                                  setblog(!Blog);
-                                }}
-                                href="#"
-                                style={{ fontSize: 18 }}
-                              >
-                                {Blog ? "-" : "+"}
-                              </a> */}
-                            </li>
-                            <li
-                              className="has-sub"
-                              onClick={() => setmobile(!mobile)}
-                            >
-                              <Link to="/event">Events</Link>
-                            </li>
-                            <li
-                              className="mean-last"
-                              onClick={() => setmobile(!mobile)}
-                            >
-                              <Link to="/contact">Contact Us</Link>
-                            </li>
-                          </ul>
-                        </nav>
-                      )}
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+    <header className={`header-area ${isScrolled ? "sticky" : ""} ${hideHeader ? "hide" : ""}`}>
+      <div className="container">
+        <div className="nav-wrapper">
+          {/* Logo */}
+          <div className="logo">
+            <Link to="/">
+              <img src={logo} alt="logo" />
+            </Link>
           </div>
+
+          {/* Desktop Menu */}
+          <nav className="main-menu d-none d-lg-flex">
+            <ul>
+              <li><Link to="/about">About Us</Link></li>
+
+              <li className="has-sub">
+                <span to="/students"><b>For Students</b> <span className="arrow">▾</span></span>
+                <ul className="submenu">
+                  <li><Link to="/students/placements">Placements</Link></li>
+                  <li><Link to="/students/internships">Internships</Link></li>
+                  <li><Link to="/students/entrepreneurship">Entrepreneurship</Link></li>
+                  <li>
+                    <a href="https://cdc.iitdh.ac.in/portal/index.html" target="_blank" rel="noreferrer">
+                      Student Portal
+                    </a>
+                  </li>
+                </ul>
+              </li>
+
+              <li className="has-sub">
+                <span to="/recruiters"><b>For Recruiters </b><span className="arrow">▾</span></span>
+                <ul className="submenu">
+                  <li><Link to="/placement">Placement</Link></li>
+                  <li><Link to="/internship">Internship</Link></li>
+                  <li>
+                    <a
+                      href="https://drive.google.com/file/d/12pAxMUUjzrhTeVq0xXWOv84mGW_dbEvO/view"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Brochure
+                    </a>
+                  </li>
+                  <li><Link to="/recruiter/faq">FAQs</Link></li>
+                </ul>
+              </li>
+
+              <li><Link to="/blog">Blog</Link></li>
+              <li><Link to="/event">Events</Link></li>
+              <li><Link to="/contact">Contact Us</Link></li>
+            </ul>
+          </nav>
+
+          {/* Mobile Toggle */}
+          <button className="mobile-toggle d-lg-none" onClick={toggleMobileMenu} aria-label="Toggle menu">
+            ☰
+          </button>
         </div>
-      </header>
 
-      {Btnshow && (
-        <>
-          <div className={`offcanvas-menu ${"active"}`}>
-            <span className="menu-close" onClick={() => setBtnshow(false)}>
-              <i className="fas fa-times" onClick={() => setBtnshow(false)} />
-            </span>
-            <form
-              role="search"
-              method="get"
-              id="searchform"
-              className="searchform"
-              action="http://wordpress.zcube.in/xconsulta/"
-            >
-              <input type="text" name="s" id="search" placeholder="Search" />
-              <button>
-                <i className="fa fa-search" />
-              </button>
-            </form>
-            <div id="cssmenu3" className="menu-one-page-menu-container">
-              <ul className="menu">
-                <li className="menu-item menu-item-type-custom menu-item-object-custom">
-                  <Link to="/">Home</Link>
-                </li>
-                <li className="menu-item menu-item-type-custom menu-item-object-custom">
-                  <Link to="/about">About Us</Link>
-                </li>
-                <li className="menu-item menu-item-type-custom menu-item-object-custom">
-                  <Link to="/courses">Courses</Link>
-                </li>
-                <li className="menu-item menu-item-type-custom menu-item-object-custom">
-                  <Link to="/pricing">Pricing </Link>
-                </li>
-                <li className="menu-item menu-item-type-custom menu-item-object-custom">
-                  <Link to="/team">Teacher</Link>
-                </li>
-                <li className="menu-item menu-item-type-custom menu-item-object-custom">
-                  <Link to="/projects">Gallery</Link>
-                </li>
-                <li className="menu-item menu-item-type-custom menu-item-object-custom">
-                  <Link to="/blog">Blog</Link>
-                </li>
-                <li className="menu-item menu-item-type-custom menu-item-object-custom">
-                  <Link to="/contact">Contact</Link>
-                </li>
-              </ul>
-            </div>
-            <div id="cssmenu2" className="menu-one-page-menu-container">
-              <ul id="menu-one-page-menu-12" className="menu">
-                <li className="menu-item menu-item-type-custom menu-item-object-custom">
-                  <Link to="#home">
-                    <span>+8 12 3456897</span>
-                  </Link>
-                </li>
-                <li className="menu-item menu-item-type-custom menu-item-object-custom">
-                  <Link to="#howitwork">
-                    <span>info@example.com</span>
-                  </Link>
-                </li>
-              </ul>
-            </div>
-          </div>
-          <div className={`offcanvas-overly ${"active"}`}> </div>
-        </>
-      )}
-    </>
+        {/* Mobile Menu */}
+        {isMenuOpen && (
+          <nav className="mobile-menu d-lg-none">
+            <ul>
+              <li><Link to="/about" onClick={() => setIsMenuOpen(false)}>About Us</Link></li>
+
+              <li>
+                <details>
+                  <summary>For Students</summary>
+                  <ul>
+                    <li><Link to="/students/placements" onClick={() => setIsMenuOpen(false)}>Placements</Link></li>
+                    <li><Link to="/students/internships" onClick={() => setIsMenuOpen(false)}>Internships</Link></li>
+                    <li><Link to="/students/entrepreneurship" onClick={() => setIsMenuOpen(false)}>Entrepreneurship</Link></li>
+                    <li>
+                      <a
+                        href="https://cdc.iitdh.ac.in/portal/index.html"
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={() => setIsMenuOpen(false)}
+                      >
+                        Student Portal
+                      </a>
+                    </li>
+                  </ul>
+                </details>
+              </li>
+
+              <li>
+                <details>
+                  <summary>For Recruiters</summary>
+                  <ul>
+                    <li><Link to="/placement" onClick={() => setIsMenuOpen(false)}>Placement</Link></li>
+                    <li><Link to="/internship" onClick={() => setIsMenuOpen(false)}>Internship</Link></li>
+                    <li>
+                      <a
+                        href="https://drive.google.com/file/d/12pAxMUUjzrhTeVq0xXWOv84mGW_dbEvO/view"
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={() => setIsMenuOpen(false)}
+                      >
+                        Brochure
+                      </a>
+                    </li>
+                    <li><Link to="/recruiter/faq" onClick={() => setIsMenuOpen(false)}>FAQs</Link></li>
+                  </ul>
+                </details>
+              </li>
+
+              <li><Link to="/blog" onClick={() => setIsMenuOpen(false)}>Blog</Link></li>
+              <li><Link to="/event" onClick={() => setIsMenuOpen(false)}>Events</Link></li>
+              <li><Link to="/contact" onClick={() => setIsMenuOpen(false)}>Contact Us</Link></li>
+            </ul>
+          </nav>
+        )}
+      </div>
+
+      {/* Styles */}
+      <style>{`
+        .header-area {
+          background: #fff;
+          box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+          position: sticky;
+          top: 0;
+          z-index: 1000;
+          transition: transform 0.28s ease, box-shadow 0.28s ease;
+          will-change: transform;
+        }
+        .header-area.hide {
+          transform: translateY(-110%);
+        }
+        .header-area.sticky {
+          box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+        }
+        .container {
+          max-width: 1140px;
+          margin: 0 auto;
+          padding: 10px 16px;
+        }
+        .nav-wrapper {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        }
+        .logo img {
+          height: 48px;
+          width: auto;
+          display: block;
+        }
+
+        /* Desktop menu */
+        .main-menu ul {
+          list-style: none;
+          margin: 0;
+          padding: 0;
+          display: flex;
+          gap: 28px;
+          align-items: center;
+        }
+        .main-menu li { position: relative; }
+        .main-menu a {
+          text-decoration: none;
+          color: #333;
+          font-weight: 500;
+          font-size: 16px;
+          padding: 8px 2px;
+          position: relative;
+          transition: color .25s ease, transform .25s ease;
+        }
+        .main-menu a::after {
+          content: "";
+          position: absolute;
+          left: 0; bottom: -3px;
+          width: 0%;
+          height: 2px;
+          background: #007bff;
+          transition: width .25s ease;
+        }
+        .main-menu a:hover { color: #007bff; transform: translateY(-1px); }
+        .main-menu a:hover::after { width: 100%; }
+        .arrow { font-size: 12px; margin-left: 4px; }
+
+        /* Dropdown */
+        .submenu {
+          opacity: 0;
+          visibility: hidden;
+          transform: translateY(10px);
+          transition: all .22s ease;
+          position: absolute;
+          top: 115%;
+          left: 0;
+          background: #fff;
+          padding: 12px;
+          border-radius: 10px;
+          box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+          list-style: none;
+          min-width: 220px;
+        }
+        .has-sub:hover .submenu {
+          opacity: 1; visibility: visible; transform: translateY(0);
+        }
+        .submenu li { margin: 6px 0; }
+        .submenu a { color: #444; font-weight: 400; }
+        .submenu a:hover { color: #007bff; }
+
+        /* Mobile */
+        .mobile-toggle {
+          font-size: 26px;
+          border: none;
+          background: none;
+          cursor: pointer;
+          padding: 6px 8px;
+        }
+        .mobile-menu {
+          background: #fff;
+          padding: 14px;
+          border-radius: 12px;
+          margin-top: 8px;
+          box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+        }
+        .mobile-menu ul {
+          list-style: none;
+          margin: 0;
+          padding: 0;
+        }
+        .mobile-menu li { margin-bottom: 10px; }
+        .mobile-menu a {
+          color: #222;
+          text-decoration: none;
+          font-weight: 500;
+        }
+        .mobile-menu details summary {
+          cursor: pointer;
+          font-weight: 600;
+          list-style: none;
+        }
+        .mobile-menu details summary::-webkit-details-marker { display: none; }
+        .mobile-menu details ul { margin-top: 8px; padding-left: 14px; }
+      `}</style>
+    </header>
   );
 }
 

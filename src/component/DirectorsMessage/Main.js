@@ -28,16 +28,16 @@ const Testimonialnew = () => {
     },
     {
       id: 3,
-      title: "Faculty In Charge's Message",
+      title: "Chairman's Message",
       quote:
-        "It gives me great pleasure to invite you to visit Indian Institute of Technology, dhArwAD for the placement and internship season 2024-2025. We are confident that our students will deliver the things in real time environments and surpass all expectations when it comes to fulfilling organizational objectives. I look forward to continuing a fruitful relationship.",
+        "It gives me great pleasure to invite you to visit Indian Institute of Technology, dhArwAD for the placement and internship season 2025-2026. We are confident that our students will deliver the things in real time environments and surpass all expectations when it comes to fulfilling organizational objectives. I look forward to continuing a fruitful relationship.",
       authorName: "Prof. Satyapriya Gupta",
       authorRole: "Dept. of Mechanical, Materials and Aerospace Engineering",
       imgSrc: FICImg,
     },
     {
       id: 4,
-      title: "Faculty In Charge's Message",
+      title: "Vice Chairman's Message",
       quote:
         "Dear Esteemed Guests, it brings me immense pleasure to extend a heartfelt invitation on behalf of the entire IIT Dharwad community. We eagerly anticipate your involvement in hiring interns from pre-final year students. We believe your visit will mark the beginning of a promising and enduring relationship between our esteemed Institute and your organization.",
       authorName: "Prof. Aniket Kataware",

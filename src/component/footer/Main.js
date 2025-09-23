@@ -193,9 +193,10 @@ function Main() {
                               style={{ display: "block" }}
                               to="tel: +91- 9010162099"
                             >
-                              Mr.Murali Krishna : +91- 9010162099
+                              Mr. Nethaji Kumar D <br></br>+91 96338 92340
+                              
                               <br />
-                              Mr. Nethaji Kumar : +91-9633892340
+                              Mr. Murali Krishna E <br></br> +91 90101 62099
                             </Link>
                           </span>
                           
@@ -205,12 +206,12 @@ function Main() {
                         <div style={{ display: "flex", alignItems: "center" }}>
                           <i className="icon fal fa-phone" />
                           <span>
-                            Placement Executive
+                            Placement Executive <br></br> Mr. Sameer Joshi
                             <Link
                               style={{ display: "block" }}
-                              to="tel:+91 8553316439"
+                              to="tel:+91 8553S316439"
                             >
-                              +91 8553316439
+                              +91 85533 16439
                             </Link>
                           </span>
                           
