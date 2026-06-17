@@ -77,14 +77,14 @@ class Testimonials extends Component {
               border: "none",
             }}
             icon={<a
-              href="https://cdc.iitdh.ac.in/portal/inf"
+              href="https://cdc.iitdh.ac.in/portal/jnf" //  link
               target="_blank"      
               style={{ background: "#ff7350", color: "white" }}
 onMouseEnter={() => this.handleMouseEnter('IN')} // Handle mouse enter
 onMouseLeave={this.handleMouseLeave}                  
             ><FaEnvelope /></a>}
           ><a
-          href="https://cdc.iitdh.ac.in/portal/inf"
+          href="https://cdc.iitdh.ac.in/portal/jnf" //  link
           target="_blank"      
           style={getLinkStyle('IN')}
 onMouseEnter={() => this.handleMouseEnter('IN')} // Handle mouse enter
@@ -95,7 +95,7 @@ onMouseLeave={this.handleMouseLeave}
               style={{ color: "white", marginBottom: "15px" }}
             >
               <a
-                          href="https://cdc.iitdh.ac.in/portal/inf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf" //  link
                           target="_blank"      
                           style={getLinkStyle('IN')}
           onMouseEnter={() => this.handleMouseEnter('IN')} // Handle mouse enter
@@ -107,7 +107,7 @@ onMouseLeave={this.handleMouseLeave}
               className="vertical-timeline-element-subtitle"
               style={{ color: "white" }}
             ><a
-            href="https://cdc.iitdh.ac.in/portal/inf"
+            href="https://cdc.iitdh.ac.in/portal/jnf" //  link
             target="_blank"      
             style={getLinkStyle('IN')}
 onMouseEnter={() => this.handleMouseEnter('IN')} // Handle mouse enter
@@ -139,7 +139,7 @@ onMouseLeave={this.handleMouseLeave}
             contentArrowStyle={{ borderRight: "7px solid #ff7350" }}
             iconStyle={{ background: "rgb(18, 88, 117)", color: "#fff" }}
             icon={<a
-              href="https://cdc.iitdh.ac.in/portal/inf"
+              href="https://cdc.iitdh.ac.in/portal/jnf" //  link
               target="_blank"      
               style={{ background: "#ff7350", color: "white" }}
 onMouseEnter={() => this.handleMouseEnter('INF')} // Handle mouse enter
@@ -147,7 +147,7 @@ onMouseLeave={this.handleMouseLeave}
             ><FaPaste /></a>}
           >
             <a
-                          href="https://cdc.iitdh.ac.in/portal/inf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf" //  link
                           target="_blank"      
                           style={getLinkStyle('INF')}
           onMouseEnter={() => this.handleMouseEnter('INF')} // Handle mouse enter
@@ -157,7 +157,7 @@ onMouseLeave={this.handleMouseLeave}
               className="vertical-timeline-element-title"
               style={{ color: "white", marginBottom: "15px" }}
             >   <a
-                          href="https://cdc.iitdh.ac.in/portal/inf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf" //  link
                           target="_blank"      
                           style={getLinkStyle('INF')}
           onMouseEnter={() => this.handleMouseEnter('INF')} // Handle mouse enter
@@ -172,7 +172,7 @@ onMouseLeave={this.handleMouseLeave}
               style={{ color: "white" }}
             >
               <a
-                          href="https://cdc.iitdh.ac.in/portal/inf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf" //  link
                           target="_blank"      
                           style={getLinkStyle('INF')}
           onMouseEnter={() => this.handleMouseEnter('INF')} // Handle mouse enter
@@ -188,14 +188,14 @@ onMouseLeave={this.handleMouseLeave}
             contentArrowStyle={{ borderRight: "7px solid #ff7350" }}
             iconStyle={{ background: "rgb(18, 88, 117)", color: "#fff" }}
             icon={<a
-              href="https://cdc.iitdh.ac.in/portal/inf"
+              href="https://cdc.iitdh.ac.in/portal/jnf" //  link
               target="_blank"      
               style={{ background: "#ff7350", color: "white" }}
 onMouseEnter={() => this.handleMouseEnter('RSP')} // Handle mouse enter
 onMouseLeave={this.handleMouseLeave}                  
             ><FaFile /></a>}
           ><a
-          href="https://cdc.iitdh.ac.in/portal/inf"
+          href="https://cdc.iitdh.ac.in/portal/jnf" //  link
           target="_blank"      
           style={getLinkStyle('RSP')}
 onMouseEnter={() => this.handleMouseEnter('RSP')} // Handle mouse enter
@@ -205,7 +205,7 @@ onMouseLeave={this.handleMouseLeave}
               className="vertical-timeline-element-title"
               style={{ color: "white", marginBottom: "15px" }}
             ><a
-            href="https://cdc.iitdh.ac.in/portal/inf"
+            href="https://cdc.iitdh.ac.in/portal/jnf" //  link
             target="_blank"      
             style={getLinkStyle('RSP')}
 onMouseEnter={() => this.handleMouseEnter('RSP')} // Handle mouse enter
@@ -217,7 +217,7 @@ onMouseLeave={this.handleMouseLeave}
               className="vertical-timeline-element-subtitle"
               style={{ color: "white" }}
             ><a
-            href="https://cdc.iitdh.ac.in/portal/inf"
+            href="https://cdc.iitdh.ac.in/portal/jnf" //  link
             target="_blank"      
             style={getLinkStyle('RSP')}
 onMouseEnter={() => this.handleMouseEnter('RSP')} // Handle mouse enter
@@ -234,14 +234,14 @@ onMouseLeave={this.handleMouseLeave}
             contentArrowStyle={{ borderRight: "7px solid #ff7350" }}
             iconStyle={{ background: "rgb(18, 88, 117)", color: "#fff" }}
             icon={<a
-              href="https://cdc.iitdh.ac.in/portal/inf"
+              href="https://cdc.iitdh.ac.in/portal/jnf" //  link
               target="_blank"      
               style={{ background: "#ff7350", color: "white" }}
 onMouseEnter={() => this.handleMouseEnter('SS')} // Handle mouse enter
 onMouseLeave={this.handleMouseLeave}                  
             ><FaList /></a>}
           ><a
-                          href="https://cdc.iitdh.ac.in/portal/inf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf" //  link
                           target="_blank"      
                           style={getLinkStyle('SS')}
           onMouseEnter={() => this.handleMouseEnter('SS')} // Handle mouse enter
@@ -251,7 +251,7 @@ onMouseLeave={this.handleMouseLeave}
               className="vertical-timeline-element-title"
               style={{ color: "white", marginBottom: "15px" }}
             ><a
-            href="https://cdc.iitdh.ac.in/portal/inf"
+            href="https://cdc.iitdh.ac.in/portal/jnf" //  link
             target="_blank"      
             style={getLinkStyle('SS')}
 onMouseEnter={() => this.handleMouseEnter('SS')} // Handle mouse enter
@@ -263,7 +263,7 @@ onMouseLeave={this.handleMouseLeave}
               className="vertical-timeline-element-subtitle"
               style={{ color: "white" }}
             ><a
-            href="https://cdc.iitdh.ac.in/portal/inf"
+            href="https://cdc.iitdh.ac.in/portal/jnf" //  link
             target="_blank"      
             style={getLinkStyle('SS')}
 onMouseEnter={() => this.handleMouseEnter('SS')} // Handle mouse enter
@@ -279,14 +279,14 @@ onMouseLeave={this.handleMouseLeave}
             contentArrowStyle={{ borderRight: "7px solid #ff7350" }}
             iconStyle={{ background: "rgb(18, 88, 117)", color: "#fff" }}
             icon={<a
-              href="https://cdc.iitdh.ac.in/portal/inf"
+              href="https://cdc.iitdh.ac.in/portal/jnf" //  link
               target="_blank"      
               style={{ background: "#ff7350", color: "white" }}
 onMouseEnter={() => this.handleMouseEnter('I')} // Handle mouse enter
 onMouseLeave={this.handleMouseLeave}                  
             ><FaUsers /></a>}
           ><a
-                          href="https://cdc.iitdh.ac.in/portal/inf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf" //  link
                           target="_blank"      
                           style={getLinkStyle('I')}
           onMouseEnter={() => this.handleMouseEnter('I')} // Handle mouse enter
@@ -296,7 +296,7 @@ onMouseLeave={this.handleMouseLeave}
               className="vertical-timeline-element-title"
               style={{ color: "white", marginBottom: "15px" }}
             ><a
-            href="https://cdc.iitdh.ac.in/portal/inf"
+            href="https://cdc.iitdh.ac.in/portal/jnf" //  link
             target="_blank"      
             style={getLinkStyle('I')}
 onMouseEnter={() => this.handleMouseEnter('I')} // Handle mouse enter
@@ -308,7 +308,7 @@ onMouseLeave={this.handleMouseLeave}
               className="vertical-timeline-element-subtitle"
               style={{ color: "white" }}
             ><a
-            href="https://cdc.iitdh.ac.in/portal/inf"
+            href="https://cdc.iitdh.ac.in/portal/jnf" //  link
             target="_blank"      
             style={getLinkStyle('I')}
 onMouseEnter={() => this.handleMouseEnter('I')} // Handle mouse enter
@@ -325,14 +325,14 @@ onMouseLeave={this.handleMouseLeave}
             contentArrowStyle={{ borderRight: "7px solid #ff7350" }}
             iconStyle={{ background: "rgb(18, 88, 117)", color: "#fff" }}
             icon={<a
-              href="https://cdc.iitdh.ac.in/portal/inf"
+              href="https://cdc.iitdh.ac.in/portal/jnf" //  link
               target="_blank"      
               style={{ background: "#ff7350", color: "white" }}
 onMouseEnter={() => this.handleMouseEnter('F')} // Handle mouse enter
 onMouseLeave={this.handleMouseLeave}                  
             ><FaFlagCheckered /></a>}
           ><a
-                          href="https://cdc.iitdh.ac.in/portal/inf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf" //  link
                           target="_blank"      
                           style={getLinkStyle('F')}
           onMouseEnter={() => this.handleMouseEnter('F')} // Handle mouse enter
@@ -342,7 +342,7 @@ onMouseLeave={this.handleMouseLeave}
               className="vertical-timeline-element-title"
               style={{ color: "white", marginBottom: "15px" }}
             ><a
-            href="https://cdc.iitdh.ac.in/portal/inf"
+            href="https://cdc.iitdh.ac.in/portal/jnf" //  link
             target="_blank"      
             style={getLinkStyle('F')}
 onMouseEnter={() => this.handleMouseEnter('F')} // Handle mouse enter
@@ -354,7 +354,7 @@ onMouseLeave={this.handleMouseLeave}
               className="vertical-timeline-element-subtitle"
               style={{ color: "white" }}
             ><a
-            href="https://cdc.iitdh.ac.in/portal/inf"
+            href="https://cdc.iitdh.ac.in/portal/jnf" //  link
             target="_blank"      
             style={getLinkStyle('F')}
 onMouseEnter={() => this.handleMouseEnter('F')} // Handle mouse enter

@@ -7,10 +7,13 @@ import Papa from "papaparse";
 import { motion, AnimatePresence } from "framer-motion";
 import LogoutButton from "./LogoutButton"; // adjust path if needed
 
+
 const localizer = momentLocalizer(moment);
+
 
 const SHEET_BASE =
   "https://docs.google.com/spreadsheets/d/e/2PACX-1vTduwTBCk7CPd7lrXChXK6AHf3pFjqahMgNhGsRlzBZpeJwv7rlUE8y8o-yHC5WD_tdaqrwLeMsHAOD/pub?output=csv";
+
 
 // --- Helpers ---
 function normalizeKeyMap(fields = []) {
@@ -145,6 +148,8 @@ export default function PlacementCalendar() {
             overflowY: "auto",
             zIndex: 300,
             boxShadow: "0 -6px 30px rgba(0,0,0,0.2)",
+            display: "flex",
+            flexDirection: "column",
           }}
         >
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12 }}>
@@ -160,7 +165,7 @@ export default function PlacementCalendar() {
               ✕
             </motion.button>
           </div>
-          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13 }}>
+          <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13, flexGrow: 1 }}>
             <tbody>
               {entries.map(([k, v]) => (
                 <tr key={k}>
@@ -170,11 +175,34 @@ export default function PlacementCalendar() {
               ))}
             </tbody>
           </table>
+          <motion.button
+            whileHover={{ scale: 1.05, background: "linear-gradient(135deg,#38bdf8,#6366f1)" }}
+            whileTap={{ scale: 0.95 }}
+            style={{
+              background: "linear-gradient(135deg,#0ea5e9,#6366f1)",
+              color: "white",
+              border: "none",
+              padding: "10px 16px",
+              borderRadius: 12,
+              cursor: "pointer",
+              fontSize: 14,
+              fontWeight: 600,
+              marginTop: 12,
+              boxShadow: "0 3px 15px rgba(0,0,0,0.25)",
+              alignSelf: "center",
+              width: "100%",
+              maxWidth: 350,
+            }}
+            // TODO: Add routing logic here on click
+            onClick={() => {}}
+          >
+            Apply
+          </motion.button>
         </motion.div>
       );
     }
 
-    // Desktop drawer
+    // Desktop drawer with sticky close button on scroll
     return (
       <motion.div
         key={details["Company Name"] + details.Date}
@@ -199,9 +227,28 @@ export default function PlacementCalendar() {
           overflowY: "auto",
           zIndex: 200,
           color: "#0f172a",
+          display: "flex",
+          flexDirection: "column",
         }}
       >
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+        <div
+          style={{
+            position: "sticky",
+            top: 0,
+            left: 0,
+            backgroundColor: "rgba(255,255,255,0.95)",
+            backdropFilter: "blur(18px)",
+            zIndex: 220,
+            display: "flex",
+            justifyContent: "space-between",
+            alignItems: "center",
+            paddingBottom: 12,
+            marginBottom: 16,
+            borderBottom: "1px solid rgba(0,0,0,0.1)",
+            borderTopLeftRadius: 20,
+            borderTopRightRadius: 20,
+          }}
+        >
           <h3 style={{ margin: 0, fontSize: 20, fontWeight: 700, color: "#0284c7" }}>{details["Company Name"]}</h3>
           <motion.button
             onClick={() => setSelected(null)}
@@ -212,7 +259,7 @@ export default function PlacementCalendar() {
             ✕
           </motion.button>
         </div>
-        <div style={{ marginTop: 16, overflowX: "auto" }}>
+        <div style={{ overflowX: "auto", flexGrow: 1 }}>
           <table style={{ width: "100%", minWidth: 350, borderCollapse: "collapse" }}>
             <tbody>
               {entries.map(([k, v]) => (
@@ -224,6 +271,29 @@ export default function PlacementCalendar() {
             </tbody>
           </table>
         </div>
+        <motion.button
+          whileHover={{ scale: 1.05, background: "linear-gradient(135deg,#38bdf8,#6366f1)" }}
+          whileTap={{ scale: 0.95 }}
+          style={{
+            background: "linear-gradient(135deg,#0ea5e9,#6366f1)",
+            color: "white",
+            border: "none",
+            padding: "10px 16px",
+            borderRadius: 12,
+            cursor: "pointer",
+            fontSize: 14,
+            fontWeight: 600,
+            marginTop: 12,
+            boxShadow: "0 3px 15px rgba(0,0,0,0.25)",
+            alignSelf: "center",
+            width: "100%",
+            maxWidth: 350,
+          }}
+          // TODO: Add routing logic here on click
+          onClick={() => {window.open("https://app.haveloc.com", "_blank");}}
+        >
+          Apply
+        </motion.button>
       </motion.div>
     );
   };

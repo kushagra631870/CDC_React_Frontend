@@ -53,7 +53,7 @@ function Scholarship() {
           >
             Register For Placements
           </a>
-          <a href="https://cdc.iitdh.ac.in/portal/inf" target="_blank"
+          <a href="https://cdc.iitdh.ac.in/portal/jnf" target="_blank" //  link
 
             className="btn ss-btn mr-15"
             style={{ marginBottom: "20px" }}

@@ -1,30 +1,30 @@
 import React from "react";
-import { Link } from "react-router-dom";
-
 import DefaultImage from "../../../assets/img/team/default-avatar-profile.jpg";
 import facultyInChargeImage1 from "../../../assets/img/team/Satya_Priya_Image.jpeg";
 import facultyInChargeImage2 from "../../../assets/img/team/ankit_v_k.JPG";
-
-import facultyAdvisorsImage1 from "../../../assets/img/team/Vandana_Bharti_Image.jpeg";
-import facultyAdvisorsImage2 from "../../../assets/img/team/Sairam_Boggavarapu_Image.jpeg";
-import facultyAdvisorsImage3 from "../../../assets/img/team/Naveen_MB_Image.jpeg";
-import facultyAdvisorsImage4 from "../../../assets/img/team/Dhriti_Sundar_Ghosh_Image.jpeg";
-import facultyAdvisorsImage5 from "../../../assets/img/team/ghosh.jpg";
+import facultyAdvisorsImage1 from "../../../assets/img/team/shraddha.png";
+import facultyAdvisorsImage3 from "../../../assets/img/team/r_prabhu.png";
+import facultyAdvisorsImage4 from "../../../assets/img/team/bal_krishna.png";
+import facultyAdvisorsImage5 from "../../../assets/img/team/sudhir.png";
 import facultyAdvisorsImage6 from "../../../assets/img/team/Ramesh_Nayaka_Image.jpeg";
-
-import teamMemberImage1 from "../../../assets/img/team/surya.jpeg";
-import teamMemberImage2 from "../../../assets/img/team/mohit.jpeg";
-import teamMemberImage3 from "../../../assets/img/team/varun.jpg";
+import facultyAdvisorsImage7 from "../../../assets/img/team/achyut.png";
+import facultyAdvisorsImage8 from "../../../assets/img/team/sairam.png";
+import facultyAdvisorsImage9 from "../../../assets/img/team/vyom.png";
+import facultyAdvisorsImage10 from "../../../assets/img/team/gosh.png";
+// import teamMemberImage1 from "../../../assets/img/team/surya.jpeg";
+// import teamMemberImage2 from "../../../assets/img/team/mohit.jpeg";
 import placementExecutiveImage from "../../../assets/img/team/Sameer_Joshi_Image.jpg";
 import TPO_Image from "../../../assets/img/team/Murali.jpeg";
 import tpo1 from "../../../assets/img/team/nethaji.jpeg";
+import kushagraImage from "../../../assets/img/team/kushagra.jpg";
+import saurabhImage from "../../../assets/img/team/saurabh.jpg";
 
 function First() {
   const facultyInCharge = [
     {
       name: "Prof. Satyapriya Gupta",
       role: "Assistant Professor",
-      dept: "Dept. of Mechanical, Materials and Aerospace Engineering",
+      dept: "Mechanical, Materials & Aerospace",
       image: facultyInChargeImage1,
       phone: "+91 88268 24591",
       mail: "cdcfic@iitdh.ac.in",
@@ -32,7 +32,7 @@ function First() {
     {
       name: "Prof. Aniket Vasantrao Kataware",
       role: "Assistant Professor",
-      dept: "Dept. of Civil & Infrastructure Engineering",
+      dept: "Civil & Infrastructure Engineering",
       image: facultyInChargeImage2,
       phone: "+91 99751 09110",
       mail: "aniket.kataware@iitdh.ac.in",
@@ -43,401 +43,515 @@ function First() {
     {
       name: "Nethaji Kumar D",
       role: "Training & Placement Officer",
-      dept: "",
       image: tpo1,
-      phone: "+91 96388 92340",
+      phone: "+91 96338 92340",
       mail: "nethajikumar@iitdh.ac.in",
-      Email: "nethajikumar@iitdh.ac.in",
-      position: "Training & Placement Officer",
       linkedin:
-      "https://www.linkedin.com/in/nethaji-kumar-d-19977277/?originalSubdomain=in",
-      
+        "https://www.linkedin.com/in/nethaji-kumar-d-19977277/?originalSubdomain=in",
     },
     {
       name: "Murali Krishna E",
       role: "Training & Placement Officer",
-      dept: "",
       image: TPO_Image,
       phone: "+91 90101 62099",
       mail: "muralik@iitdh.ac.in",
-      Email: "muralik@iitdh.ac.in",
-      position: "Training & Placement Officer",
-       linkedin: "https://in.linkedin.com/in/emkemk",
-  },
-
+      linkedin: "https://in.linkedin.com/in/emkemk",
+    },
   ];
 
   const placementExecutive = [
     {
       name: "Sameer Joshi",
       role: "Placement Executive",
-      dept: "",
       image: placementExecutiveImage,
       phone: "+91 85533 16439",
       mail: "sameerjoshi@iitdh.ac.in",
-      position: "Placement Executive",
+    },
+  ];
+
+  const executiveTechnicalAssistants = [
+    {
+      name: "Sourabh Agalagatti",
+      role: "Executive Technical Assistant",
+      image: saurabhImage,
+      phone: "+91 99164 84873",
+      mail: "sourabhagalagattii@iitdh.ac.in",
+      linkedin: "",
+    },
+    {
+      name: "Kushagra Kulkarni",
+      role: "Executive Technical Assistant",
+      image: kushagraImage,
+      phone: "+91 98457 29814",
+      mail: "kushagrakulkarni@iitdh.ac.in",
+      linkedin: "",
     },
   ];
 
   const facultyAdvisors = [
     {
-      name: "Dr. Vandana Bharti",
+      name: "Prof. Ramesh Nayaka",
       role: "Assistant Professor",
-      dept: "Dept. of Computer Science and Engineering",
-      image: facultyAdvisorsImage1,
-      mail: "vandana@iitdh.ac.in",
-    },
-    {
-      name: "Dr. Sairam Boggavarapu",
-      role: "Assistant Professor",
-      dept: "Dept. of EECE",
-      image: facultyAdvisorsImage2,
-      mail: "sairam@iitdh.ac.in",
-    },
-    {
-      name: "Dr. Naveen MB",
-      role: "Assistant Professor",
-      dept: "Dept. of EECE",
-      image: facultyAdvisorsImage3,
-      mail: "naveenmb@iitdh.ac.in",
-    },
-    {
-      name: "Dr. Dhriti Sundar Ghosh",
-      role: "Assistant Professor",
-      dept: "Dept. of Physics",
-      image: facultyAdvisorsImage4,
-      mail: "dhriti.ghost@iitdh.ac.in",
-    },
-    {
-      name: "Dr. Shashwata Ghosh",
-      role: "Assistant Professor",
-      dept: "Dept. of Chemical Engineering",
-      image: facultyAdvisorsImage5,
-      mail: "shashwata.ghosh@iitdh.ac.in",
-    },
-    {
-      name: "Dr. Ramesh Nayaka",
-      role: "Assistant Professor",
-      dept: "Dept. of Civil and Infrastructure Engineering",
-      image: facultyAdvisorsImage6,
+      dept: "Civil & Infrastructure Engineering",
       mail: "ramesh.nayaka@iitdh.ac.in",
+      image: facultyAdvisorsImage6,
+    },
+    {
+      name: "Prof. Shraddha Srivastava",
+      role: "Assistant Professor",
+      dept: "Mathematics",
+      mail: "shraddha@iitdh.ac.in",
+      image: facultyAdvisorsImage1,
+    },
+    {
+      name: "Prof. R Prabhu",
+      role: "Associate Professor",
+      dept: "Physics",
+      mail: "prabhurama@iitdh.ac.in",
+      image: facultyAdvisorsImage3,
+    },
+    {
+      name: "Prof. Bal Krishna Chaube",
+      role: "Assistant Professor",
+      dept: "Biosciences and Bioengineering",
+      mail: "balkrishna@iitdh.ac.in",
+      image: facultyAdvisorsImage4,
+    },
+    {
+      name: "Prof. Sudhir Kumar Sahoo",
+      role: "Assistant Professor",
+      dept: "Chemistry",
+      mail: "sudhirks@iitdh.ac.in",
+      image: facultyAdvisorsImage5,
+    },
+    {
+      name: "Prof. Achyut Mani Tripathi",
+      role: "Assistant Professor",
+      dept: "Computer Science & Engineering",
+      mail: "t.achyut@iitdh.ac.in",
+      image: facultyAdvisorsImage7,
+    },
+    {
+      name: "Prof. Sairam Boggavarapu",
+      role: "Assistant Professor",
+      dept: "EE & Communication Engineering",
+      mail: "sairam@iitdh.ac.in",
+      image: facultyAdvisorsImage8,
+    },
+    {
+      name: "Prof. Vyom Sharma",
+      role: "Assistant Professor",
+      dept: "Mechanical, Materials & Aerospace",
+      mail: "vyom@iitdh.ac.in",
+      image: facultyAdvisorsImage9,
+    },
+    {
+      name: "Prof. Shashwata Ghosh",
+      role: "Assistant Professor",
+      dept: "Chemical Engineering",
+      mail: "shashwata.ghosh@iitdh.ac.in",
+      image: facultyAdvisorsImage10,
     },
   ];
 
-  const teamMembers = [
+  /* const teamMembers = [
+    {
+      name: "Surya Narayan Upadhyay",
+      role: "CDC Student Representative",
+      image: teamMemberImage1,
+      phone: "+91 73984 21950",
+      mail: "220020052@iitdh.ac.in",
+      linkedin: "https://www.linkedin.com/in/surya-narayan-upadhyay/",
+    },
     {
       name: "Velivela Mohith Naga",
-      role: "",
+      role: "Student Head",
       image: teamMemberImage2,
       phone: "+91 93474 58634",
       mail: "220120028@iitdh.ac.in",
       linkedin:
         "https://www.linkedin.com/in/velivela-mohith-naga-sai-4a3b32264/?originalSubdomain=in",
     },
-    {
-      name: "Surya Narayan Upadhyay",
-      role: "",
-      image: teamMemberImage1,
-      phone: "+91 73984 21950",
-      mail: "220020052@iitdh.ac.in",
-      linkedin: "https://www.linkedin.com/in/surya-narayan-upadhyay/",
-    },
   ];
 
   const seniorCoordinators = [
-    { name: "Nilesh", mail: "", phone: "" },
-    { name: "Yash", mail: "", phone: "" },
-    { name: "Varshita", mail: "", phone: "" },
-    { name: "Abhiraj", mail: "", phone: "" },
-    { name: "Shreya", mail: "", phone: "" },
-    { name: "Ritesh", mail: "", phone: "" },
-    { name: "Kavichelvan", mail: "", phone: "" },
-    { name: "Shreyas", mail: "", phone: "" },
-    { name: "Dev Srivastav", mail: "", phone: "" },
-    { name: "Saikat Ghosh", mail: "", phone: "" },
-    { name: "Vidit", mail: "", phone: "" },
-    { name: "Swaroop Sahoo", mail: "", phone: "" },
-  ];
+    { name: "Nilesh" },
+    { name: "Yash" },
+    { name: "Varshita" },
+    { name: "Abhiraj" },
+    { name: "Shreya" },
+    { name: "Ritesh" },
+    { name: "Kavichelvan" },
+    { name: "Shreyas" },
+    { name: "Dev Srivastava" },
+    { name: "Saikat Ghosh" },
+    { name: "Vidit" },
+    { name: "Swarup Sahoo" },
+  ]; */
 
   return (
     <>
-      <section
-        className="team-area fix p-relative pt-150 pb-80"
-        style={{ background: "#f7f9ff" }}
-      >
-        <div className="container">
-          <div className="col">
-            {/* Faculty in Charge */}
-            <div className="col">
-              <div
-                className="d-flex justify-content-center"
-                style={{ paddingBottom: "30px", paddingTop: "10px" }}
-              >
-                <h2>Chairman & Vice Chairman</h2>
-              </div>
-              <div className="row d-flex justify-content-center">
-                {facultyInCharge.map((member, index) => (
-                  <div key={index} className="col-xl-3 col-md-6">
-                    <div className="single-team mb-40">
-                      <div className="team-thumb">
-                        <div className="brd">
-                          <Link to="/menteacher">
-                            <img src={member.image} alt="img" />
-                          </Link>
-                        </div>
-                      </div>
-                      <div className="team-info">
-                        <h4>
-                          <Link to="/menteacher">{member.name}</Link>
-                        </h4>
-                        <p>{member.role}</p>
-                        <p>{member.dept}</p>
-                        <div className="team-social">
-                          <ul>
-                            <li>
-                              <Link to={`mailto:${member.mail}`}>
-                                <i className="fa fa-envelope" />
-                              </Link>
-                            </li>
-                            <li>
-                              <Link to={`tel:${member.phone}`}>
-                                <i className="fa fa-phone" />
-                              </Link>
-                            </li>
-                            
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                ))}
+      <style>{`
+      .team-section {
+        background: #f7f9ff;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 12px 60px;
+      }
+      .section-title {
+        font-size: 2rem;
+        font-weight: 700;
+        color: #20519f;
+        margin: 32px 0 20px;
+        text-align: center;
+      }
+      .card-row {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        gap: 24px;
+        margin-bottom: 16px;
+        max-width: 1000px;
+        padding-bottom: 8px;
+        scrollbar-width: thin;
+      }
+      .card-row::-webkit-scrollbar {
+        height: 8px;
+      }
+      .card-row::-webkit-scrollbar-thumb {
+        background: #ccc;
+        border-radius: 4px;
+      }
+
+      .card-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+        max-width: 1000px;
+        margin-bottom: 16px;
+      }
+      .profile-card {
+        background: #fff;
+        box-shadow: 0 8px 24px rgba(50,72,123,0.12);
+        border-radius: 20px;
+        width: 220px;
+        min-height: 280px;
+        padding: 22px 16px 22px 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        animation: fadeInCard 0.9s ease forwards;
+        transition: box-shadow 0.25s ease, transform 0.25s ease;
+        flex-shrink: 0;
+      }
+      .profile-card:hover {
+        box-shadow: 0 20px 48px rgba(51,77,122,0.25);
+        transform: translateY(-6px) scale(1.05);
+      }
+      @keyframes fadeInCard {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .avatar {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        margin-bottom: 15px;
+        border: 3px solid #eaf1ff;
+        box-shadow: 0 4px 12px rgba(48,48,94,0.15);
+        background: #f7faff;
+      }
+      .profile-card h4 {
+        font-size: 1.15rem;
+        font-weight: 700;
+        margin-bottom: 8px;
+        color: #27374d;
+        text-align: center;
+      }
+      .role-chip {
+        background: #e5f0ff;
+        color: #1669d9;
+        font-size: 0.95em;
+        padding: 5px 16px;
+        border-radius: 10px;
+        margin-bottom: 10px;
+        text-align: center;
+        font-weight: 600;
+      }
+      .dept {
+        color: #555;
+        font-size: 0.95em;
+        margin-bottom: 8px;
+        text-align: center;
+      }
+      .team-icons {
+        display: flex;
+        gap: 18px;
+        justify-content: center;
+        margin-top: auto;
+      }
+      .team-icons a {
+        color: #51668a;
+        font-size: 1.3em;
+        transition: color 0.17s ease;
+      }
+      .team-icons a:hover {
+        color: #1669d9;
+      }
+      .student-coord-box {
+        background: #fff;
+        border-radius: 14px;
+        box-shadow: 0 6px 20px rgba(90,100,133,0.12);
+        padding: 22px 16px;
+        margin: 32px auto 0;
+        max-width: 470px;
+      }
+      .student-coord-title {
+        text-align: center;
+        color: #20519f;
+        font-weight: 700;
+        font-size: 1.2rem;
+        margin-bottom: 18px;
+      }
+      .student-coord-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+      }
+      .coord-item {
+        min-width: 90px;
+        padding: 9px 14px;
+        border-radius: 10px;
+        background: #e5f0ff;
+        text-align: center;
+        font-weight: 600;
+        font-size: 0.96rem;
+        color: #225;
+        user-select: none;
+      }
+      /* Responsive adjustments */
+      @media (max-width: 1028px) {
+        .card-row {
+          max-width: 90vw;
+        }
+      }
+      @media (max-width: 768px) {
+        .profile-card {
+          width: 180px;
+          min-height: 240px;
+          padding: 16px 12px 18px 12px;
+        }
+        .avatar {
+          width: 80px;
+          height: 80px;
+          margin-bottom: 12px;
+        }
+        .role-chip {
+          padding: 4px 12px;
+        }
+      }
+      @media (max-width: 480px) {
+        .card-row {
+          flex-direction: column !important;
+          align-items: center;
+          gap: 20px;
+          overflow-x: unset;
+          max-width: 100vw;
+          padding-bottom: 0;
+        }
+        .profile-card {
+          width: 90vw;
+          min-height: auto;
+          padding: 20px 16px;
+        }
+        .avatar {
+          width: 90px;
+          height: 90px;
+          margin-bottom: 15px;
+        }
+        .card-grid {
+          flex-direction: column;
+          align-items: center;
+          gap: 20px;
+        }
+      }
+      `}
+      </style>
+
+      <section className="team-section">
+        <h2 className="section-title">Chairman & Vice Chairman</h2>
+        <div className="card-row">
+          {facultyInCharge.map((member, idx) => (
+            <div className="profile-card" key={idx}>
+              <img
+                className="avatar"
+                src={member.image || DefaultImage}
+                alt={member.name}
+              />
+              <h4>{member.name}</h4>
+              <div className="role-chip">{member.role}</div>
+              <div className="dept">{member.dept}</div>
+              <div className="team-icons">
+                <a href={`mailto:${member.mail}`}>
+                  <i className="fa fa-envelope" aria-hidden="true" />
+                </a>
+                <a href={`tel:${member.phone}`}>
+                  <i className="fa fa-phone" aria-hidden="true" />
+                </a>
               </div>
             </div>
-
-            {/* TPO */}
-            <h2 className="text-center">Training & Placement Officer</h2>
-            {TPO.length > 0 && (
-              <div className="col">
-                <div className="row d-flex justify-content-center">
-                  {TPO.map((member, index) => (
-                    <div key={index} className="col-xl-3 col-md-6">
-                      <div className="single-team mb-40">
-                        <div className="team-thumb">
-                          <div className="brd">
-                            <Link to="/menteacher">
-                              <img src={member.image} alt="img" />
-                            </Link>
-                          </div>
-                        </div>
-                        <div className="team-info">
-                          <h4>
-                            <Link to="/menteacher">{member.name}</Link>
-                          </h4>
-                          <p>{member.role}</p>
-                          <p>{member.phone}</p>
-                          <p>{member.Email}</p>
-                          <div className="team-social">
-                            <ul>
-                              <li>
-                                <Link to={`mailto:${member.mail}`}>
-                                  <i className="fa fa-envelope" />
-                                </Link>
-                              </li>
-                              <li>
-                                <Link to={`tel:${member.phone}`}>
-                                  <i className="fa fa-phone" />
-                                </Link>
-                              </li>
-                            
-                              {member.linkedin && (
-      <li>
-        <a
-          href={member.linkedin}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <i className="fab fa-linkedin" />
-        </a>
-      </li>
-    )}
-                            </ul>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {/* Placement Executive */}
-            {placementExecutive.length > 0 && (
-              <div className="col">
-                <div className="row d-flex justify-content-center">
-                  <h2 className="text-center">Placement Executive</h2>
-                  {placementExecutive.map((member, index) => (
-                    <div key={index} className="col-xl-3 col-md-6">
-                      <div className="single-team mb-40">
-                        <div className="team-thumb">
-                          <div className="brd">
-                            <Link to="/menteacher">
-                              <img src={member.image} alt="img" />
-                            </Link>
-                          </div>
-                        </div>
-                        <div className="team-info">
-                          <h4>
-                            <Link to="/menteacher">{member.name}</Link>
-                          </h4>
-                          <p>{member.role}</p>
-                          <div className="team-social">
-                            <ul>
-                              <li>
-                                <Link to={`mailto:${member.mail}`}>
-                                  <i className="fa fa-envelope" />
-                                </Link>
-                              </li>
-                              <li>
-                                <Link to={`tel:${member.phone}`}>
-                                  <i className="fa fa-phone" />
-                                </Link>
-                              </li>
-                            </ul>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            {/* Faculty Advisors */}
-            <div className="col">
-              <div
-                className="d-flex justify-content-center"
-                style={{ paddingBottom: "30px", paddingTop: "10px" }}
-              >
-                <h2>Faculty Advisors</h2>
-              </div>
-              <div className="row d-flex justify-content-center">
-                {facultyAdvisors.map((member, index) => (
-                  <div key={index} className="col-xl-3 col-md-6">
-                    <div
-                      className="single-team mb-40"
-                      style={{ minHeight: "420px" }}
-                    >
-                      <div className="team-thumb">
-                        <div className="brd">
-                          <Link to="/menteacher">
-                            <img src={member.image} alt="img" />
-                          </Link>
-                        </div>
-                      </div>
-                      <div className="team-info">
-                        <h4>
-                          <Link to="/menteacher">{member.name}</Link>
-                        </h4>
-                        <p>{member.role}</p>
-                        <p>{member.dept}</p>
-                        <div className="team-social">
-                          <ul>
-                            <li>
-                              <Link to={`mailto:${member.mail}`}>
-                                <i className="fa fa-envelope" />
-                              </Link>
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Student Heads */}
-            <div className="col">
-              <div
-                className="d-flex justify-content-center"
-                style={{ paddingBottom: "30px", paddingTop: "10px" }}
-              >
-                <h2>CDC Student Heads</h2>
-              </div>
-              <div className="row">
-                {teamMembers.map((member, index) => (
-                  <div key={index} className="col-xl-6 col-md-6">
-                    <div
-                      className="single-team mb-40"
-                      style={{ minHeight: "350px" }}
-                    >
-                      <div className="team-thumb">
-                        <div className="brd">
-                          <Link to="/menteacher">
-                            <img src={member.image} alt="img" />
-                          </Link>
-                        </div>
-                      </div>
-                      <div className="team-info">
-                        <h4>
-                          <Link to="/menteacher">{member.name}</Link>
-                        </h4>
-                        <p>{member.role}</p>
-                        <div className="team-social">
-                          <ul>
-                            <li>
-                              <Link to={member.linkedin}>
-                                <i className="fab fa-linkedin" />
-                              </Link>
-                            </li>
-                            <li>
-                              <Link to={`tel:${member.phone}`}>
-                                <i className="fa fa-phone" />
-                              </Link>
-                            </li>
-                            <li>
-                              <Link to={`mailto:${member.mail}`}>
-                                <i className="fa fa-envelope" />
-                              </Link>
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Student Coordinators (Compact Grid) */}
-            <div className="col-12 mt-5">
-              <div className="card col-md-10 mx-auto">
-                <div className="card-body">
-                  <h3 className="text-center mb-4">Student Coordinators</h3>
-                  <div className="row text-center">
-                    {seniorCoordinators.map((member, index) => (
-                      <div key={index} className="col-md-4 col-sm-6 mb-3">
-                        <h5>{member.name}</h5>
-                        <div>
-                          {member.mail && (
-                            <Link to={`mailto:${member.mail}`} className="mx-2">
-                              <i className="fa fa-envelope" />
-                            </Link>
-                          )}
-                          {member.phone && (
-                            <Link to={`tel:${member.phone}`} className="mx-2">
-                              <i className="fa fa-phone" />
-                            </Link>
-                          )}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          ))}
         </div>
+
+        <h2 className="section-title">Training & Placement Officers</h2>
+        <div className="card-row">
+          {TPO.map((member, idx) => (
+            <div className="profile-card" key={idx}>
+              <img
+                className="avatar"
+                src={member.image || DefaultImage}
+                alt={member.name}
+              />
+              <h4>{member.name}</h4>
+              <div className="role-chip">{member.role}</div>
+              <div className="team-icons">
+                <a href={`mailto:${member.mail}`}>
+                  <i className="fa fa-envelope" aria-hidden="true" />
+                </a>
+                <a href={`tel:${member.phone}`}>
+                  <i className="fa fa-phone" aria-hidden="true" />
+                </a>
+                {member.linkedin && (
+                  <a href={member.linkedin} target="_blank" rel="noopener noreferrer">
+                    <i className="fab fa-linkedin" aria-hidden="true" />
+                  </a>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <h2 className="section-title">Placement Executive</h2>
+        <div className="card-row">
+          {placementExecutive.map((member, idx) => (
+            <div className="profile-card" key={idx}>
+              <img
+                className="avatar"
+                src={member.image || DefaultImage}
+                alt={member.name}
+              />
+              <h4>{member.name}</h4>
+              <div className="role-chip">{member.role}</div>
+              <div className="team-icons">
+                <a href={`mailto:${member.mail}`}>
+                  <i className="fa fa-envelope" aria-hidden="true" />
+                </a>
+                <a href={`tel:${member.phone}`}>
+                  <i className="fa fa-phone" aria-hidden="true" />
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <h2 className="section-title">Executive Technical Assistants</h2>
+        <div className="card-row">
+          {executiveTechnicalAssistants.map((member, idx) => (
+            <div className="profile-card" key={idx}>
+              <img
+                className="avatar"
+                src={member.image || DefaultImage}
+                alt={member.name}
+              />
+              <h4>{member.name}</h4>
+              <div className="role-chip">{member.role}</div>
+              <div className="team-icons">
+                {member.linkedin && (
+                  <a href={member.linkedin} target="_blank" rel="noopener noreferrer">
+                    <i className="fab fa-linkedin" aria-hidden="true" />
+                  </a>
+                )}
+                <a href={`tel:${member.phone}`}>
+                  <i className="fa fa-phone" aria-hidden="true" />
+                </a>
+                {member.mail && (
+                  <a href={`mailto:${member.mail}`}>
+                    <i className="fa fa-envelope" aria-hidden="true" />
+                  </a>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <h2 className="section-title">Faculty Advisors</h2>
+        <div className="card-grid">
+          {facultyAdvisors.map((member, idx) => (
+            <div className="profile-card" key={idx}>
+              <img
+                className="avatar"
+                src={member.image || DefaultImage}
+                alt={member.name}
+              />
+              <h4>{member.name}</h4>
+              <div className="role-chip">{member.role}</div>
+              <div className="dept">{member.dept}</div>
+              <div className="team-icons">
+                <a href={`mailto:${member.mail}`}>
+                  <i className="fa fa-envelope" aria-hidden="true" />
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        {/* <h2 className="section-title">CDC Student Heads</h2>
+        <div className="card-row">
+          {teamMembers.map((member, idx) => (
+            <div className="profile-card" key={idx}>
+              <img
+                className="avatar"
+                src={member.image || DefaultImage}
+                alt={member.name}
+              />
+              <h4>{member.name}</h4>
+              <div className="role-chip">{member.role}</div>
+              <div className="team-icons">
+                {member.linkedin && (
+                  <a href={member.linkedin} target="_blank" rel="noopener noreferrer">
+                    <i className="fab fa-linkedin" aria-hidden="true" />
+                  </a>
+                )}
+                <a href={`tel:${member.phone}`}>
+                  <i className="fa fa-phone" aria-hidden="true" />
+                </a>
+                <a href={`mailto:${member.mail}`}>
+                  <i className="fa fa-envelope" aria-hidden="true" />
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="student-coord-box">
+          <h3 className="student-coord-title">Student Coordinators</h3>
+          <div className="student-coord-list">
+            {seniorCoordinators.map((coord, idx) => (
+              <div key={idx} className="coord-item">{coord.name}</div>
+            ))}
+          </div>
+        </div> */}
       </section>
     </>
   );

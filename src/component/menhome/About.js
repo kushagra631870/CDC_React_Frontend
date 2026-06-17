@@ -55,13 +55,14 @@ function About() {
                         transformational. */}
                  
                 </p>
-                <p style={{textAlign:"justify"}}>
-                  {/* We are proud to offer top ranige in employment services such and
-                        asser payroll and benefits administrato managemen and asistance with
-                        global business range ployment employer readings from religious
-                        texts or literature are also commonly inc compliance. */}
-                  Indian Institute of Technology dhArwAD (IITdh) is one of the third Generation (3-G) IITs, which were established by the Ministry of Education (MoE), Government of India (GoI). It was started in August 2016 under the mentorship of IIT Bombay. Our academic journey began in the Academic Year (AY) 2016-17, with the establishment of four-year Bachelor of Technology (B. Tech.) programs - Mechanical Engineering (ME), Electrical Engineering (EE) and Computer Science & Engineering (CSE).
-                </p>
+                <p style={{ textAlign: "justify" }}>
+  Indian Institute of Technology dhArwAD (IITdh) is one of the third Generation (3-G) IITs, which were established by the Ministry of Education (MoE), Government of India (GoI). It was started in August 2016 under the mentorship of IIT Bombay. Our academic journey began in the Academic Year (AY) 2016-17, with the establishment of four-year Bachelor of Technology (B. Tech.) programs - Mechanical Engineering (ME), Electrical Engineering (EE) and Computer Science & Engineering (CSE).
+</p>
+
+<p style={{ textAlign: "justify" }}>
+  Currently our Institute offers four other B. Tech. programs - Engineering Physics (EP), Mathematics & Computing (M&C), Civil & Infrastructure Engineering (C&IE), Chemical & Biochemical Engineering (C&BE) as well as a five-year Bachelor of Science-Master of Science (BS-MS) program, a two-year Master of Technology (M. Tech.) Program and a Master of Science (MS) Program offered by the three oldest Departments of Mechanical, Materials & Aerospace Engineering (MMAE), Electrical, Electronics & Communication Engineering (EECE) and CSE. Our Ph. D program is offered by all the ten Departments [which also include the other seven Departments of Bio Science & Bio Engineering (BSBE), Chemical Engineering (ChE), Chemistry, C&IE, Humanities, Economics, Arts and Rural Technologies (HEART), Mathematics and Physics].
+</p>
+
                 {/* <p>
                     The institute aims to make education an innovative and enriching experience through a unique blend of academic, sports and extra-curricular programs delivered within a student-centric culture to enable the younger generation emerge as future leaders.
                     </p>

@@ -97,7 +97,7 @@ const Interninfo = () => {
             <h5 style={styles.text}>
               Interested companies will fill out the
               <a
-                href="https://cdc.iitdh.ac.in/portal/inf"
+                href="https://cdc.iitdh.ac.in/portal/jnf" //  link
                 target="_blank"
                 style={{ color: "rgb(255, 115, 80)" }}
               >

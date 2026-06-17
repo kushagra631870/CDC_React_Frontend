@@ -102,7 +102,7 @@ function Main() {
                       </li> */}
                       <li>
                         <a
-                          href="https://cdc.iitdh.ac.in/portal/inf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf" //  link
                           target="_blank"
                         >
                           INF
@@ -110,7 +110,7 @@ function Main() {
                       </li>
                       <li>
                         <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf" // temp link
                           target="_blank"
                         >
                           JNF

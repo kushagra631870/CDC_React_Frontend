@@ -1,5 +1,7 @@
 import React, { useEffect, useContext } from "react";
 import { Route, Routes, useLocation, Navigate } from "react-router-dom";
+
+// Common Layout
 import Footer from "../component/footer/Main";
 import Header from "../component/headerone/Main";
 
@@ -7,6 +9,8 @@ import Header from "../component/headerone/Main";
 import Home from "../component/home/Main";
 import About from "../component/About/Main";
 import Error from "../component/Pages/error/Main";
+import DirectorsMessage from "../component/DirectorsMessage/Main";
+import Rti from "../component/Rti/Main";
 
 // Blog / Events / Contact
 import Blog from "../component/Blog/Main";
@@ -15,10 +19,7 @@ import Events from "../component/Pages/event/Main";
 import EventDetails from "../component/Pages/eventdeatils/Main";
 import Contact from "../component/contact/Main";
 import eventsData from "../data/events.json";
-import Eventdeatils from "../component/Pages/eventdeatils/Main";
-import Event from "../component/Pages/event/Main";
 import blogsData from "../data/blogs.json";
-import Blogdeatils from "../component/Blogdeatils/Main";
 
 // Students
 import StudentsMain from "../component/Pages/students/Main";
@@ -31,11 +32,15 @@ import Register from "../component/Pages/students/Register";
 import Internships from "../component/Pages/students/Internships";
 import Entrepreneurship from "../component/Pages/students/Entrepreneurship";
 
+// Recruiters
+import RecruiterFaq from "../component/Pages/recruiterFaq/Main";
+import JNF from "../component/Pages/students/jnf"; //  Added this import
+
+// Our Team
+import OurTeam from "../component/Pages/menteacher/First";
+
 // Auth
 import { AuthContext } from "../context/AuthContext";
-
-// our team
-import OurTeam from "../component/Pages/menteacher/First";
 
 // ProtectedRoute component
 function ProtectedRoute({ children }) {
@@ -65,29 +70,33 @@ function Index() {
       <Header />
       <main className="page-content">
         <Routes>
-          {/* Public Routes */}
+          {/* ---------------- PUBLIC ROUTES ---------------- */}
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
-
-          {/* Blog */}
-          <Route path="/blog" element={<Blog />} />
-        <Route
-          path="/blog-details/:id"
-          element={<Blogdeatils blogsData={blogsData} />}
-        />
-
-          {/* Events */}
-         <Route path="/event" element={<Event />} />
-        <Route
-          path="/single-event/:id"
-          element={<Eventdeatils eventsData={eventsData} />}
-        />
-
-          {/* Contact */}
-          <Route path="/contact" element={<Contact />} />
+          <Route path="/Directors-Message" element={<DirectorsMessage />} />
           <Route path="/team" element={<OurTeam />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/placement-stats" element={<Rti />} />
 
-          {/* Students */}
+          {/* ---------------- BLOG ---------------- */}
+          <Route path="/blog" element={<Blog />} />
+          <Route
+            path="/blog-details/:id"
+            element={<BlogDetails blogsData={blogsData} />}
+          />
+
+          {/* ---------------- EVENTS ---------------- */}
+          <Route path="/event" element={<Events />} />
+          <Route
+            path="/single-event/:id"
+            element={<EventDetails eventsData={eventsData} />}
+          />
+
+          {/* ---------------- RECRUITERS ---------------- */}
+          <Route path="/recruiter/faq" element={<RecruiterFaq />} />
+          <Route path="/recruiters/jnf" element={<JNF />} /> {/* JNF route added */}
+
+          {/* ---------------- STUDENTS ---------------- */}
           <Route path="/students/*" element={<StudentsMain />} />
           <Route path="/students/login" element={<Login />} />
           <Route path="/students/register" element={<Register />} />
@@ -128,7 +137,7 @@ function Index() {
             }
           />
 
-          {/* 404 */}
+          {/* ---------------- 404 FALLBACK ---------------- */}
           <Route path="*" element={<Error />} />
         </Routes>
       </main>

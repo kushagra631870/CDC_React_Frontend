@@ -142,7 +142,7 @@ const Placementinfo = () => {
           <h5 style={styles.subText}>
             Interested companies will fill out the{" "}
             <a
-              href="https://cdc.iitdh.ac.in/portal/jnf"
+              href="https://cdc.iitdh.ac.in/portal/jnf" // temp link
               target="_blank"
               style={{ color: "rgb(255, 115, 80)" }}
             >
@@ -155,7 +155,7 @@ const Placementinfo = () => {
           <h5 style={styles.subText}>
             Before filling the form kindly refer to the
             <a
-              href="https://drive.google.com/file/d/12pAxMUUjzrhTeVq0xXWOv84mGW_dbEvO/view"
+              href="https://drive.google.com/file/d/10FhahhDUn3U1fmfLnteJNr3YhaaFIaLf/view?usp=sharing"
               target="_blank"
               style={{ color: "rgb(255, 115, 80)" }}
             >

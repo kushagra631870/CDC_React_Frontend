@@ -2,7 +2,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import RecruitersTable from "./RecruitersTable";
-import Guidelines from "./Guidelines"; // ✅ Import Guidelines component
+import Guidelines from "./Guidelines"; // Import Guidelines component
 
 function Internships() {
   const [activeTab, setActiveTab] = useState(null); // null = nothing on right
@@ -91,7 +91,7 @@ function Internships() {
                 transition={{ duration: 0.5 }}
                 className="card shadow-sm border-0 p-4 rounded-3"
               >
-                {/* ✅ Use Guidelines component */}
+                {/* Use Guidelines component */}
                 <Guidelines />
               </motion.div>
             )}

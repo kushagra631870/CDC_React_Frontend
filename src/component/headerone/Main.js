@@ -34,7 +34,6 @@ function Main() {
         return;
       }
 
-      // If mobile menu open, keep header visible
       if (isMenuOpen) {
         setHideHeader(false);
         lastScrollY.current = y;
@@ -44,7 +43,6 @@ function Main() {
       const goingDown = y > lastScrollY.current;
       const passedThreshold = y > 80;
 
-      // Hide only when scrolling down and past threshold
       if (goingDown && passedThreshold) {
         setHideHeader(true);
       } else {
@@ -54,7 +52,6 @@ function Main() {
       lastScrollY.current = y;
     };
 
-    // Run once to set initial
     onScroll();
 
     let rafId = 0;
@@ -73,7 +70,7 @@ function Main() {
   const toggleMobileMenu = () => {
     setIsMenuOpen((open) => {
       const next = !open;
-      if (next) setHideHeader(false); // reveal header if opening menu
+      if (next) setHideHeader(false);
       return next;
     });
   };
@@ -95,13 +92,15 @@ function Main() {
               <li><Link to="/about">About Us</Link></li>
 
               <li className="has-sub">
-                <span to="/students"><b>For Students</b> <span className="arrow">▾</span></span>
+                <a href="https://cdc.iitdh.ac.in/portal" target="_blank" rel="noreferrer" className="menu-parent">
+                  <b>For Students</b> <span className="arrow">▾</span>
+                </a>
                 <ul className="submenu">
-                  <li><Link to="/students/placements">Placements</Link></li>
-                  <li><Link to="/students/internships">Internships</Link></li>
-                  <li><Link to="/students/entrepreneurship">Entrepreneurship</Link></li>
+                  <li><a href="https://cdc.iitdh.ac.in/portal" target="_blank" rel="noreferrer">Placements</a></li>
+                  <li><a href="https://cdc.iitdh.ac.in/portal" target="_blank" rel="noreferrer">Internships</a></li>
+                  <li><a href="https://cdc.iitdh.ac.in/portal" target="_blank" rel="noreferrer">Entrepreneurship</a></li>
                   <li>
-                    <a href="https://cdc.iitdh.ac.in/portal/index.html" target="_blank" rel="noreferrer">
+                    <a href="https://cdc.iitdh.ac.in/portal" target="_blank" rel="noreferrer">
                       Student Portal
                     </a>
                   </li>
@@ -109,13 +108,16 @@ function Main() {
               </li>
 
               <li className="has-sub">
-                <span to="/recruiters"><b>For Recruiters </b><span className="arrow">▾</span></span>
+                <Link to="#" className="menu-parent">
+                  <b>For Recruiters</b> <span className="arrow">▾</span>
+                </Link>
                 <ul className="submenu">
                   <li><Link to="/placement">Placement</Link></li>
                   <li><Link to="/internship">Internship</Link></li>
+                  <li><a href="https://cdc.iitdh.ac.in/portal/jnf" target="_blank" rel="noreferrer">JNF/INF</a></li>
                   <li>
                     <a
-                      href="https://drive.google.com/file/d/12pAxMUUjzrhTeVq0xXWOv84mGW_dbEvO/view"
+                      href="https://drive.google.com/file/d/10FhahhDUn3U1fmfLnteJNr3YhaaFIaLf/view?usp=sharing"
                       target="_blank"
                       rel="noreferrer"
                     >
@@ -129,6 +131,7 @@ function Main() {
               <li><Link to="/blog">Blog</Link></li>
               <li><Link to="/event">Events</Link></li>
               <li><Link to="/contact">Contact Us</Link></li>
+              <li><Link to="/placement-stats">Placement Stats</Link></li>
             </ul>
           </nav>
 
@@ -148,12 +151,12 @@ function Main() {
                 <details>
                   <summary>For Students</summary>
                   <ul>
-                    <li><Link to="/students/placements" onClick={() => setIsMenuOpen(false)}>Placements</Link></li>
-                    <li><Link to="/students/internships" onClick={() => setIsMenuOpen(false)}>Internships</Link></li>
-                    <li><Link to="/students/entrepreneurship" onClick={() => setIsMenuOpen(false)}>Entrepreneurship</Link></li>
+                    <li><a href="https://cdc.iitdh.ac.in/portal" target="_blank" rel="noreferrer" onClick={() => setIsMenuOpen(false)}>Placements</a></li>
+                    <li><a href="https://cdc.iitdh.ac.in/portal" target="_blank" rel="noreferrer" onClick={() => setIsMenuOpen(false)}>Internships</a></li>
+                    <li><a href="https://cdc.iitdh.ac.in/portal" target="_blank" rel="noreferrer" onClick={() => setIsMenuOpen(false)}>Entrepreneurship</a></li>
                     <li>
                       <a
-                        href="https://cdc.iitdh.ac.in/portal/index.html"
+                        href="https://cdc.iitdh.ac.in/portal"
                         target="_blank"
                         rel="noreferrer"
                         onClick={() => setIsMenuOpen(false)}
@@ -173,6 +176,16 @@ function Main() {
                     <li><Link to="/internship" onClick={() => setIsMenuOpen(false)}>Internship</Link></li>
                     <li>
                       <a
+                        href="https://cdc.iitdh.ac.in/portal/jnf"
+                        target="_blank"
+                        rel="noreferrer"
+                        onClick={() => setIsMenuOpen(false)}
+                      >
+                        JNF/INF
+                      </a>
+                    </li>
+                    <li>
+                      <a
                         href="https://drive.google.com/file/d/12pAxMUUjzrhTeVq0xXWOv84mGW_dbEvO/view"
                         target="_blank"
                         rel="noreferrer"
@@ -189,10 +202,13 @@ function Main() {
               <li><Link to="/blog" onClick={() => setIsMenuOpen(false)}>Blog</Link></li>
               <li><Link to="/event" onClick={() => setIsMenuOpen(false)}>Events</Link></li>
               <li><Link to="/contact" onClick={() => setIsMenuOpen(false)}>Contact Us</Link></li>
+              <li><Link to="/placement-stats" onClick={() => setIsMenuOpen(false)}>Placement Stats</Link></li>
             </ul>
           </nav>
         )}
       </div>
+
+      
 
       {/* Styles */}
       <style>{`
@@ -237,7 +253,8 @@ function Main() {
           align-items: center;
         }
         .main-menu li { position: relative; }
-        .main-menu a {
+        .main-menu a,
+        .main-menu .menu-parent {
           text-decoration: none;
           color: #333;
           font-weight: 500;
@@ -245,8 +262,10 @@ function Main() {
           padding: 8px 2px;
           position: relative;
           transition: color .25s ease, transform .25s ease;
+          white-space: nowrap; /* <<< prevent breaking into two lines */
         }
-        .main-menu a::after {
+        .main-menu a::after,
+        .main-menu .menu-parent::after {
           content: "";
           position: absolute;
           left: 0; bottom: -3px;
@@ -255,8 +274,15 @@ function Main() {
           background: #007bff;
           transition: width .25s ease;
         }
-        .main-menu a:hover { color: #007bff; transform: translateY(-1px); }
-        .main-menu a:hover::after { width: 100%; }
+        .main-menu a:hover,
+        .main-menu .menu-parent:hover {
+          color: #007bff;
+          transform: translateY(-1px);
+        }
+        .main-menu a:hover::after,
+        .main-menu .menu-parent:hover::after {
+          width: 100%;
+        }
         .arrow { font-size: 12px; margin-left: 4px; }
 
         /* Dropdown */

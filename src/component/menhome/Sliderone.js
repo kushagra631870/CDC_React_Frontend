@@ -147,7 +147,7 @@ function Sliderone() {
                           Contact Us <i className="fal fa-long-arrow-right" />
                         </Link>
                         <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf" //temp link
                           target="_blank"
                           className="btn ss-btn mr-15"
                           data-animation="fadeInLeft"
@@ -162,7 +162,7 @@ function Sliderone() {
                           <i className="fal fa-long-arrow-right" />
                         </a>
                         <a
-                          href="https://cdc.iitdh.ac.in/portal/inf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf" //  link
                           target="_blank"
                           className="btn ss-btn mr-15"
                           data-animation="fadeInLeft"
@@ -342,7 +342,7 @@ function Sliderone() {
                   </div> */}
                   <div className="text">
                     <h5>
-                      <Link to="https://drive.google.com/file/d/12pAxMUUjzrhTeVq0xXWOv84mGW_dbEvO/view">
+                      <Link to="https://drive.google.com/file/d/10FhahhDUn3U1fmfLnteJNr3YhaaFIaLf/view?usp=sharing">
                         Read our brochure
                       </Link>
                     </h5>
@@ -351,7 +351,7 @@ function Sliderone() {
                       crafted informational brochure.
                     </p>
                     <Link
-                      to="https://drive.google.com/file/d/1N3gjPwgOSC2XvUOwhdcfDpJ74VrTUHUt/view"
+                      to="https://drive.google.com/file/d/10FhahhDUn3U1fmfLnteJNr3YhaaFIaLf/view?usp=sharing"
                       style={
                         isDesktop
                           ? { position: "absolute", bottom: "24px" }

@@ -88,7 +88,7 @@ class Testimonials extends Component {
           //   onMouseEnter={() => this.handleMouseEnter('invitation')} // Handle mouse enter
           // onMouseLeave={this.handleMouseLeave}
               icon={<a
-                href="https://cdc.iitdh.ac.in/portal/jnf" target="_blank" 
+                href="https://cdc.iitdh.ac.in/portal/jnfjnf" target="_blank" // link
                 style={{ background: "#ff7350", color: "white" }}
                 onMouseEnter={() => this.handleMouseEnter('invitation')} // Handle mouse enter
           onMouseLeave={this.handleMouseLeave}><FaEnvelope /></a>}
@@ -99,7 +99,7 @@ class Testimonials extends Component {
                 style={{ color: "white", marginBottom: "15px" }}
               >
                 <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('invitation')}
           onMouseEnter={() => this.handleMouseEnter('invitation')} // Handle mouse enter
@@ -113,7 +113,7 @@ class Testimonials extends Component {
                 style={{ color: "white" }}
               >
                 <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf" // link
                           target="_blank"      
                           style={getLinkStyle('invitation')}
           onMouseEnter={() => this.handleMouseEnter('invitation')} // Handle mouse enter
@@ -148,14 +148,14 @@ class Testimonials extends Component {
               contentArrowStyle={{ borderRight: "7px solid #ff7350" }}
               iconStyle={{ background: "rgb(18, 88, 117)", color: "#fff" }}
               icon={<a
-                href="https://cdc.iitdh.ac.in/portal/jnf" target="_blank" 
+                href="https://cdc.iitdh.ac.in/portal/jnf" target="_blank" rel="noreferrer"
                 style={{ background: "#ff7350", color: "white" }}
                 onMouseEnter={() => this.handleMouseEnter('JNF')} // Handle mouse enter
           onMouseLeave={this.handleMouseLeave}><FaPaste /></a>}
             >
               <a
                           href="https://cdc.iitdh.ac.in/portal/jnf"
-                          target="_blank"      
+                          target="_blank" rel="noreferrer"
                           style={getLinkStyle('JNF')}
           onMouseEnter={() => this.handleMouseEnter('JNF')} // Handle mouse enter
           onMouseLeave={this.handleMouseLeave}                  
@@ -165,7 +165,7 @@ class Testimonials extends Component {
                 style={{ color: "white", marginBottom: "15px" }}
               ><a
                           href="https://cdc.iitdh.ac.in/portal/jnf"
-                          target="_blank"      
+                          target="_blank" rel="noreferrer"
                           style={getLinkStyle('JNF')}
           onMouseEnter={() => this.handleMouseEnter('JNF')} // Handle mouse enter
           onMouseLeave={this.handleMouseLeave}                  
@@ -180,7 +180,7 @@ class Testimonials extends Component {
               >
                <a
                           href="https://cdc.iitdh.ac.in/portal/jnf"
-                          target="_blank"      
+                          target="_blank" rel="noreferrer"
                           style={getLinkStyle('JNF')}
           onMouseEnter={() => this.handleMouseEnter('JNF')} // Handle mouse enter
           onMouseLeave={this.handleMouseLeave}                  
@@ -197,7 +197,7 @@ class Testimonials extends Component {
               contentArrowStyle={{ borderRight: "7px solid #ff7350" }}
               iconStyle={{ background: "rgb(18, 88, 117)", color: "#fff" }}
               icon={<a
-                href="https://cdc.iitdh.ac.in/portal/jnf"
+                href="https://cdc.iitdh.ac.in/portal/jnf"// link
                 target="_blank"      
                 style={{ background: "#ff7350", color: "white" }}
 onMouseEnter={() => this.handleMouseEnter('RSP')} // Handle mouse enter
@@ -205,7 +205,7 @@ onMouseLeave={this.handleMouseLeave}
               ><FaFile /></a>}
             >
               <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('RSP')}
           onMouseEnter={() => this.handleMouseEnter('RSP')} // Handle mouse enter
@@ -216,7 +216,7 @@ onMouseLeave={this.handleMouseLeave}
                 style={{ color: "white", marginBottom: "15px" }}
               >
                 <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('RSP')}
           onMouseEnter={() => this.handleMouseEnter('RSP')} // Handle mouse enter
@@ -230,7 +230,7 @@ onMouseLeave={this.handleMouseLeave}
                 style={{ color: "white" }}
               >
                 <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('RSP')}
           onMouseEnter={() => this.handleMouseEnter('RSP')} // Handle mouse enter
@@ -249,7 +249,7 @@ onMouseLeave={this.handleMouseLeave}
               contentArrowStyle={{ borderRight: "7px solid #ff7350" }}
               iconStyle={{ background: "rgb(18, 88, 117)", color: "#fff" }}
               icon={<a
-                href="https://cdc.iitdh.ac.in/portal/jnf"
+                href="https://cdc.iitdh.ac.in/portal/jnf"// link
                 target="_blank"      
                 style={{ background: "#ff7350", color: "white" }}
 onMouseEnter={() => this.handleMouseEnter('SS')} // Handle mouse enter
@@ -257,7 +257,7 @@ onMouseLeave={this.handleMouseLeave}
               ><FaList /></a>}
             >
               <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('SS')}
           onMouseEnter={() => this.handleMouseEnter('SS')} // Handle mouse enter
@@ -268,7 +268,7 @@ onMouseLeave={this.handleMouseLeave}
                 style={{ color: "white", marginBottom: "15px" }}
               >
                  <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('SS')}
           onMouseEnter={() => this.handleMouseEnter('SS')} // Handle mouse enter
@@ -281,7 +281,7 @@ onMouseLeave={this.handleMouseLeave}
                 style={{ color: "white" }}
               >
                 <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('SS')}
           onMouseEnter={() => this.handleMouseEnter('SS')} // Handle mouse enter
@@ -298,7 +298,7 @@ onMouseLeave={this.handleMouseLeave}
               contentArrowStyle={{ borderRight: "7px solid #ff7350" }}
               iconStyle={{ background: "rgb(18, 88, 117)", color: "#fff" }}
               icon={ <a
-                href="https://cdc.iitdh.ac.in/portal/jnf"
+                href="https://cdc.iitdh.ac.in/portal/jnf"// link
                 target="_blank"      
                 style={{ background: "#ff7350", color: "white" }}
 onMouseEnter={() => this.handleMouseEnter('I')} // Handle mouse enter
@@ -306,7 +306,7 @@ onMouseLeave={this.handleMouseLeave}
               ><FaUsers /></a>}
             >
               <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('I')}
           onMouseEnter={() => this.handleMouseEnter('I')} // Handle mouse enter
@@ -317,7 +317,7 @@ onMouseLeave={this.handleMouseLeave}
                 style={{ color: "white", marginBottom: "15px" }}
               >
                 <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('I')}
           onMouseEnter={() => this.handleMouseEnter('I')} // Handle mouse enter
@@ -329,7 +329,7 @@ onMouseLeave={this.handleMouseLeave}
                 style={{ color: "white" }}
               >
                 <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('I')}
           onMouseEnter={() => this.handleMouseEnter('I')} // Handle mouse enter
@@ -347,7 +347,7 @@ onMouseLeave={this.handleMouseLeave}
               contentArrowStyle={{ borderRight: "7px solid #ff7350" }}
               iconStyle={{ background: "rgb(18, 88, 117)", color: "#fff" }}
               icon={ <a
-                href="https://cdc.iitdh.ac.in/portal/jnf"
+                href="https://cdc.iitdh.ac.in/portal/jnf"// link
                 target="_blank"      
                 style={{ background: "#ff7350", color: "white" }}
 onMouseEnter={() => this.handleMouseEnter('f')} // Handle mouse enter
@@ -355,7 +355,7 @@ onMouseLeave={this.handleMouseLeave}
               ><FaFlagCheckered /></a>}
             >
                <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('I')}
           onMouseEnter={() => this.handleMouseEnter('I')} // Handle mouse enter
@@ -366,10 +366,10 @@ onMouseLeave={this.handleMouseLeave}
                 style={{ color: "white", marginBottom: "15px" }}
               >
                <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('f')}
-          onMouseEnter={() => this.handleMouseEnter('f')} // Handle mouse enter
+          onMouseEnter={() => this.handleMouseEnter('f')} // Handle mouse 
           onMouseLeave={this.handleMouseLeave}                  
                         >  Finalizing</a>
               </h3>
@@ -378,7 +378,7 @@ onMouseLeave={this.handleMouseLeave}
                 style={{ color: "white" }}
               >
                 <a
-                          href="https://cdc.iitdh.ac.in/portal/jnf"
+                          href="https://cdc.iitdh.ac.in/portal/jnf"// link
                           target="_blank"      
                           style={getLinkStyle('f')}
           onMouseEnter={() => this.handleMouseEnter('f')} // Handle mouse enter
